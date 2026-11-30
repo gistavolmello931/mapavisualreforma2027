@@ -3,606 +3,595 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Mapa Visual da Reforma 2027 | O que muda no seu negócio</title>
-<meta name="description" content="O que muda no imposto do seu negócio em janeiro de 2027, explicado em 20 mapas visuais sem juridiquês.">
-<meta property="og:title" content="Mapa Visual da Reforma 2027">
-<meta property="og:description" content="O que muda no seu negócio em 2027, em mapas visuais.">
-<meta property="og:image" content="MAPAREFORMA2027-mockup-v1.webp">
-<link rel="preload" as="image" href="MAPAREFORMA2027-mockup-v1.webp">
+<title>Mapa Visual da Reforma Tributária 2027 | O que muda no imposto do seu negócio</title>
+<meta name="description" content="Mais de 200 páginas visuais para o dono de loja, salão, oficina e prestador de serviço entender a Reforma Tributária de 2027: CBS, IBS, Simples Nacional, preço e nota fiscal, sem juridiquês.">
+<link rel="preload" as="image" href="MAPAREFORMA2027-mockup-v3.webp" fetchpriority="high">
 <style>
-:root{--azul:#1B2A4A;--azul2:#24365c;--ouro:#F28C28;--claro:#f5f7fa;--texto:#1c2a2e;--cinza:#5b6669}
+:root{--navy:#0B2F5B;--navy2:#123F78;--azul:#1E5FAF;--azulc:#EAF2FC;--ouro:#E0A526;--ouro2:#B8861B;--verde:#178A4F;--verde2:#0F6B3B;--creme:#FFF7E6;--texto:#1F2937;--cinza:#5B6470;--borda:#E3E8EF}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:var(--claro);line-height:1.5}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--texto);background:#fff;line-height:1.55;-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
-.wrap{max-width:560px;margin:0 auto;padding:0 18px}
-section{padding:40px 0}
-h1{font-size:clamp(1.55rem,6.4vw,2.3rem);line-height:1.15;font-weight:800}
-h2{font-size:clamp(1.35rem,5.4vw,1.8rem);line-height:1.2;font-weight:800;margin-bottom:18px;text-align:center}
-.btn{display:block;width:100%;text-align:center;background:var(--ouro);color:#fff;font-weight:800;font-size:1.05rem;text-decoration:none;padding:16px 14px;border-radius:12px;box-shadow:0 4px 0 #c96a12;letter-spacing:.3px}
-.btn:active{transform:translateY(2px);box-shadow:0 2px 0 #c96a12}
+svg.i{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
+.wrap{max-width:560px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h1{font-size:clamp(1.5rem,6.6vw,2.3rem);line-height:1.15;font-weight:800;letter-spacing:-.4px;color:var(--navy)}
+h2{font-size:clamp(1.3rem,5.6vw,1.85rem);line-height:1.2;font-weight:800;color:var(--navy);text-align:center;text-transform:uppercase;letter-spacing:-.2px;margin-bottom:12px}
+.lead{text-align:center;color:var(--cinza);font-size:1rem;margin:0 auto 26px;max-width:470px}
+.pill{display:inline-flex;align-items:center;gap:6px;background:#FFF4D6;border:1px solid #E9C66B;color:#6B4A00;font-size:.74rem;font-weight:800;letter-spacing:.6px;text-transform:uppercase;padding:6px 14px;border-radius:99px}
+.cent{text-align:center}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;text-align:center;background:linear-gradient(180deg,#1C9A59,var(--verde));color:#fff;font-weight:800;font-size:1.12rem;letter-spacing:.4px;text-decoration:none;padding:17px 16px;border-radius:14px;box-shadow:0 5px 0 var(--verde2),0 12px 24px rgba(23,138,79,.28);text-transform:uppercase}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 var(--verde2)}
+.btn svg{width:20px;height:20px}
+@keyframes pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+.pulsa{animation:pulso 2s ease-in-out infinite}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .6s ease,transform .6s ease}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.pulsa,.quica{animation:none!important}}
+.toque{display:inline-flex;align-items:center;gap:6px;background:var(--navy);color:#fff;font-weight:700;font-size:.82rem;padding:7px 14px;border-radius:99px;animation:quica 1.3s ease-in-out infinite}
+.toque svg{width:16px;height:16px}
+@keyframes quica{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+.lista{list-style:none;display:grid;gap:10px}
+.lista li{display:flex;gap:10px;align-items:flex-start;font-size:.98rem}
+.ck{flex:0 0 24px;height:24px;border-radius:50%;background:var(--verde);color:#fff;display:flex;align-items:center;justify-content:center;margin-top:1px}
+.ck svg{width:14px;height:14px;stroke-width:3}
+
+/* barra de oferta */
+.topo-oferta{background:var(--navy);color:#fff;text-align:center;font-size:.74rem;font-weight:700;letter-spacing:.8px;padding:7px 10px;text-transform:uppercase}
+.topo-oferta b{color:var(--ouro)}
 /* 1. venda imediata */
-.hero{background:var(--azul);color:#fff;padding:18px 0 26px}
-.selo{display:inline-block;background:rgba(242,182,50,.16);color:var(--ouro);border:1px solid var(--ouro);font-size:.78rem;font-weight:700;padding:4px 10px;border-radius:99px;margin-bottom:10px}
-.hero h1 span{color:var(--ouro)}
-.hero p{margin:6px 0 10px;font-size:.95rem;opacity:.92}
-.hero img{width:auto;max-width:100%;max-height:190px;object-fit:contain;margin:0 auto 12px;border-radius:12px}
-.hero small{display:block;text-align:center;margin-top:8px;font-size:.8rem;opacity:.8}
+.hero{background:radial-gradient(120% 70% at 50% 0%,#F3F8FF 0%,#fff 60%);padding:14px 0 30px;text-align:center}
+.hero .pill{margin-bottom:10px}
+.hero h1 .az{color:var(--azul)}
+.hero h1 .vd{color:var(--verde)}
+.hero .mock{height:min(calc(100svh - 372px),calc(100vw - 30px),520px);min-height:190px;width:auto;max-width:100%;aspect-ratio:1/1;object-fit:cover;margin:10px auto 8px;border-radius:18px;box-shadow:0 18px 40px rgba(11,47,91,.18)}
+.hero .curta{font-size:.92rem;color:var(--cinza);margin:0 0 8px}
+.precohero{display:flex;align-items:baseline;justify-content:center;gap:8px;margin-bottom:8px;font-weight:700;color:var(--navy);font-size:.9rem}
+.precohero b{font-size:1.6rem;color:var(--verde)}
+.precohero span{font-size:.8rem;color:var(--cinza);font-weight:600}
+.hero .depois{text-align:left;margin-top:26px}
+.hero .depois .lista li{font-size:.93rem}
+.recebe{display:flex;align-items:center;justify-content:center;gap:8px;font-size:.85rem;color:var(--cinza);margin-top:16px}
+.recebe svg{width:18px;height:18px;color:var(--azul)}
+@media (max-height:700px){.hero{padding-top:8px}.hero h1{font-size:1.38rem}.hero .curta{display:none}.hero .mock{height:min(calc(100svh - 318px),calc(100vw - 30px))}}
+
 /* 2. demonstrativo */
-.carrossel{position:relative;overflow:hidden;border-radius:14px;touch-action:pan-y}
+.creme{background:var(--creme)}
+.azulc{background:linear-gradient(180deg,#F3F8FF,var(--azulc))}
+.carrossel{position:relative;overflow:hidden;border-radius:16px;touch-action:pan-y;cursor:zoom-in;box-shadow:0 16px 36px rgba(11,47,91,.16);background:#fff}
 .trilho{display:flex;transition:transform .6s ease}
 .trilho img{flex:0 0 100%;width:100%;aspect-ratio:2/3;object-fit:contain;background:#fff;user-select:none;-webkit-user-drag:none}
-.pontos{display:flex;justify-content:center;gap:8px;margin-top:12px}
-.pontos button{width:10px;height:10px;border-radius:50%;border:0;background:#cfd6d8;cursor:pointer}
-.pontos button.on{background:var(--azul)}
-/* listas */
-.lista{list-style:none;display:grid;gap:10px}
-.lista li{background:#fff;border:1px solid #e3e8ef;border-radius:12px;padding:12px 14px 12px 44px;position:relative}
-.lista li::before{content:"";position:absolute;left:14px;top:15px;width:18px;height:18px;border-radius:50%;background:var(--ouro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5 12l4 4 10-10' stroke='%23ffffff' stroke-width='3' fill='none'/%3E%3C/svg%3E") center/12px no-repeat}
-/* 4. urgência */
-.urg{background:var(--azul2);color:#fff;text-align:center}
-.urg h2{color:#fff}
-.urg p{margin-bottom:18px}
-.urg strong{color:var(--ouro)}
-/* 7. bônus */
-.bonus{display:grid;gap:12px}
-.bonus div{background:#fff;border:2px dashed var(--ouro);border-radius:12px;padding:14px}
-.bonus b{display:block;color:var(--azul)}
-.bonus img{width:100%;max-width:210px;margin:0 auto 10px;border-radius:10px;height:auto}
-.bonus span{font-size:.8rem;font-weight:700;color:#c96a12}
-/* comparativo */
-.comp{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.comp div{border-radius:12px;padding:14px;text-align:center}
-.comp .caro{background:#eceff0;color:#4a5558}
-.comp .nosso{background:var(--azul);color:#fff}
-.comp b{display:block;font-size:1.2rem;margin:6px 0}
-.comp .nosso b{color:var(--ouro)}
-.fonte{font-size:.75rem;color:var(--cinza);text-align:center;margin-top:8px}
-/* 8. planos */
-.planos{display:grid;gap:16px}
-.plano{background:#fff;border-radius:16px;padding:20px 18px;border:1px solid #e1ddd2}
-.plano h3{font-size:1.1rem;margin-bottom:8px}
-.plano ul{list-style:none;margin:10px 0 14px;display:grid;gap:6px;font-size:.95rem}
-.plano li::before{content:"✓ ";font-weight:800}
-.plano .preco{font-size:2rem;font-weight:800;line-height:1}
-.plano .preco small{font-size:.9rem;font-weight:600}
-.plano .obs{font-size:.85rem;margin:4px 0 14px}
-.basico{opacity:.82;filter:grayscale(.9)}
-.basico .btn{background:#d9dcdc;color:#3d4547;box-shadow:0 4px 0 #b3b8b8}
-.basico img{width:110px;margin:0 auto 10px;border-radius:8px}
-.completo{border:3px solid var(--ouro);box-shadow:0 10px 30px rgba(15,59,69,.15);position:relative}
-.completo .tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:var(--ouro);color:var(--azul);font-weight:800;font-size:.75rem;padding:4px 12px;border-radius:99px;white-space:nowrap}
-.completo img{width:100%;max-width:300px;margin:0 auto 10px}
-.completo .preco{color:var(--azul)}
-.economia{background:#fff6dd;border-radius:8px;padding:8px 10px;font-size:.88rem;font-weight:700;color:#7a5a0c;margin-bottom:14px}
-/* garantia */
-.garantia{display:flex;gap:14px;align-items:center;background:#fff;border-radius:14px;padding:16px;border:1px solid #e1ddd2}
-.garantia .n{flex:0 0 70px;height:70px;border-radius:50%;background:var(--azul);color:var(--ouro);display:flex;flex-direction:column;align-items:center;justify-content:center;font-weight:800;line-height:1}
-.garantia .n small{font-size:.65rem;color:#fff}
-/* 9. faq */
-details{background:#fff;border:1px solid #e1ddd2;border-radius:12px;margin-bottom:10px}
-summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";float:right;font-weight:800}
-details[open] summary::after{content:"−"}
-details p{padding:0 16px 14px}
-/* 10. rodapé */
-footer{background:var(--azul);color:#cfdcdf;padding:28px 0;font-size:.85rem;text-align:center}
-footer nav{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin:10px 0}
-footer a{color:#fff}
-footer .marca{font-weight:800;color:var(--ouro);font-size:1rem}
+.lupa{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:6px;background:rgba(11,47,91,.9);color:#fff;font-size:.78rem;font-weight:700;padding:6px 12px;border-radius:99px;pointer-events:none;white-space:nowrap}
+.lupa svg{width:15px;height:15px}
+.pontos{display:flex;justify-content:center;gap:2px;margin-top:10px}
+.pontos button{width:24px;height:24px;border:0;background:transparent;cursor:pointer;position:relative}
+.pontos button::after{content:"";position:absolute;inset:8px;border-radius:50%;background:#c8d2de}
+.pontos button.on::after{background:var(--navy);inset:7px}
+.uso{margin:34px 0 0;border-radius:18px;overflow:hidden;box-shadow:0 16px 36px rgba(11,47,91,.16);position:relative}
+.uso figcaption{position:absolute;left:12px;right:12px;bottom:12px;background:rgba(11,47,91,.9);color:#fff;font-size:.88rem;font-weight:600;padding:10px 14px;border-radius:12px;line-height:1.35}
+.h3c{text-align:center;font-size:1.05rem;font-weight:800;color:var(--navy);text-transform:uppercase;margin:36px 0 14px;letter-spacing:.3px}
+.cards{display:grid;gap:12px}
+.card{background:#fff;border:1px solid var(--borda);border-radius:16px;padding:18px;display:flex;gap:14px;align-items:flex-start;box-shadow:0 4px 14px rgba(11,47,91,.05)}
+.ico{flex:0 0 46px;height:46px;border-radius:12px;background:linear-gradient(145deg,var(--navy2),var(--navy));color:var(--ouro);display:flex;align-items:center;justify-content:center}
+.card b{display:block;color:var(--navy);font-size:1rem;margin-bottom:3px}
+.card p{font-size:.92rem;color:var(--cinza);line-height:1.45}
 
-/* animações e etapas (v2) */
-@keyframes pulso{0%,100%{transform:scale(1)}50%{transform:scale(1.035)}}
-.pulsa{animation:pulso 1.8s ease-in-out infinite}
-.rv{opacity:0;transform:translateY(24px);transition:opacity .6s ease,transform .6s ease}
-.rv.on{opacity:1;transform:none}
-@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}.pulsa{animation:none}}
-.precohero{display:flex;white-space:nowrap;font-size:.9rem;align-items:baseline;justify-content:center;gap:8px;margin:0 0 8px;font-weight:800}
-.precohero b{color:var(--ouro);font-size:1.55rem}
-.precohero span{font-size:.85rem;opacity:.85;font-weight:600}
-.confia{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:8px;font-size:.75rem;opacity:.9}
-.confia span::before{content:"✓ ";color:var(--ouro);font-weight:800}
-.etapas{display:grid;gap:10px;counter-reset:e}
-.etapa{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:12px 14px}
-.etapa i{flex:0 0 38px;height:38px;border-radius:50%;background:var(--ouro);color:#fff;font-style:normal;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:1.1rem}
-.etapa b{display:block;color:var(--azul)}
-.rotulo{display:inline-block;background:var(--azul);color:#fff;font-size:.75rem;font-weight:800;padding:4px 12px;border-radius:99px;margin:0 auto 10px}
-.cent{text-align:center}
-.bonus{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:10px;-webkit-overflow-scrolling:touch}
-.bonus div{flex:0 0 78%;scroll-snap-align:center}
-.dica{font-size:.8rem;color:var(--cinza);text-align:center;margin-top:4px}
-.extras{display:grid;gap:8px}
-.extras div{background:#fff;border:1px solid #e3e8ef;border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;font-size:.92rem}
-.extras b{color:#c96a12;white-space:nowrap}
-.barra{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--azul);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;box-shadow:0 -6px 20px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .35s ease}
-.barra.on{transform:none}
-.barra p{color:#fff;font-size:.8rem;line-height:1.2;flex:1}
-.barra p b{color:var(--ouro);font-size:1.1rem;display:block}
-.barra .btn{width:auto;flex:0 0 auto;padding:12px 18px;font-size:.95rem}
-body{padding-bottom:0}
-@media (max-height:620px){.hero img{max-height:165px}.hero p{font-size:.9rem;margin:4px 0 8px}}
-.linha{position:relative;margin:4px 0 18px;padding-left:22px;text-align:left}
-.linha::before{content:"";position:absolute;left:7px;top:6px;bottom:6px;width:3px;background:rgba(255,255,255,.25);border-radius:3px}
-.pt{position:relative;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.15);border-radius:12px;padding:12px 14px;margin-bottom:10px;font-size:.92rem}
-.pt::before{content:"";position:absolute;left:-21px;top:16px;width:13px;height:13px;border-radius:50%;background:#fff;border:3px solid var(--ouro)}
-.pt span{display:inline-block;background:var(--ouro);color:#fff;font-size:.7rem;font-weight:800;padding:2px 8px;border-radius:99px;margin-bottom:4px}
-.pt b{display:block;color:#fff;margin-bottom:2px}
-.agora{border-color:var(--ouro);background:rgba(242,140,40,.15)}
-.agora::before{background:var(--ouro);box-shadow:0 0 0 6px rgba(242,140,40,.3);animation:pulso 1.6s infinite}
-.porque{background:#fff;color:var(--texto);border-radius:14px;padding:14px 16px;margin-bottom:18px;text-align:left}
-.porque b{display:block;color:var(--azul);margin-bottom:6px}
-.porque ul{padding-left:18px;display:grid;gap:6px;font-size:.92rem}
-
-/* v3: comparativo e animações */
-.comp{align-items:stretch;margin-top:16px}
-.comp .caro{background:#eef1f4;color:#6b7680;border:1px dashed #c3cad3}
-.comp .caro b{white-space:nowrap;font-size:1.05rem;color:#8a949e;text-decoration:line-through;text-decoration-color:#d9534f;text-decoration-thickness:2px}
-.comp .nosso{background:linear-gradient(160deg,#F28C28,#e2701a);color:#fff;border:3px solid #fff;box-shadow:0 10px 26px rgba(242,140,40,.45);transform:scale(1.04);position:relative}
-.comp .nosso b{color:#fff;font-size:1.55rem}
-.comp .nosso::before{content:"MELHOR ESCOLHA";position:absolute;top:-12px;left:50%;transform:translateX(-50%);background:var(--azul);color:#fff;font-size:.66rem;font-weight:800;padding:3px 10px;border-radius:99px;white-space:nowrap}
-@keyframes flutua{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
-.hero img{animation:flutua 3.5s ease-in-out infinite}
-@keyframes brilho{0%{left:-60%}60%,100%{left:130%}}
-.btn{position:relative;overflow:hidden}
-.btn::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);animation:brilho 3s ease-in-out infinite}
-.basico .btn::after{display:none}
-.bonus{scroll-behavior:smooth}
-.bonus div{transition:transform .3s ease}
-.bonus div.ativo{transform:scale(1.02);border-style:solid}
-.bpts{display:flex;justify-content:center;gap:7px;margin-top:8px}
-.bpts i{width:9px;height:9px;border-radius:50%;background:#cfd6d8;display:block;transition:background .3s}
-.bpts i.on{background:var(--ouro)}
-.etapa i{transition:transform .4s}
-.etapa.rv.on i{animation:pop .6s ease}
-@keyframes pop{0%{transform:scale(.4)}70%{transform:scale(1.15)}100%{transform:scale(1)}}
-.pt.rv{transform:translateX(-24px)}
-.pt.rv.on{transform:none}
-.plano.completo .tag{animation:pulso 1.8s ease-in-out infinite}
-@media (prefers-reduced-motion:reduce){.hero img,.btn::after,.plano.completo .tag{animation:none}}
-
-/* v4: uma dobra por tela no celular */
-html{scroll-snap-type:y proximity}
-.hero,main>section,body>section{min-height:100svh;display:flex;flex-direction:column;justify-content:center;scroll-snap-align:start;scroll-margin-top:0}
-.hero{padding:16px 0 18px}
-.hero .wrap{display:flex;flex-direction:column;align-items:center;text-align:center}
-.hero h1{font-size:1.65rem;line-height:1.18;margin:10px 0 8px}
-.hero img{height:min(calc(100svh - 300px),calc(100vw - 28px),560px);min-height:200px;max-width:100%;width:auto;aspect-ratio:1/1;object-fit:cover;max-height:none;margin:4px auto 12px}
-.hero .btn{width:100%}
-@media (max-height:620px){.hero h1{font-size:1.45rem}.hero img{height:min(calc(100svh - 280px),calc(100vw - 28px));min-height:180px;max-height:none}.hero .confia{display:none}}
-section{padding:34px 0}
-
-/* v5: mais visual, menos texto, interativo */
-.sub{text-align:center;color:var(--cinza);font-size:.92rem;margin:-10px 0 16px}
-.urg .sub{color:#c9d3e3}
-.lupa{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);background:rgba(27,42,74,.85);color:#fff;font-size:.78rem;font-weight:700;padding:5px 12px;border-radius:99px;pointer-events:none;white-space:nowrap}
-.carrossel{cursor:zoom-in}
-.passos{display:flex;align-items:center;justify-content:center;gap:6px;margin-top:18px}
-.passos div{flex:1;background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:10px 4px;text-align:center;font-size:.8rem;font-weight:700;color:var(--azul);line-height:1.2}
-.passos i{display:block;font-style:normal;font-size:1.7rem;margin-bottom:4px}
-.passos em{font-style:normal;color:var(--ouro);font-weight:800;font-size:1.4rem}
-.casos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
-.casos button{background:#fff;border:2px solid #e3e8ef;border-radius:14px;padding:12px 4px;font:inherit;font-size:.8rem;font-weight:700;color:var(--azul);cursor:pointer;line-height:1.15;transition:transform .15s,border-color .15s}
-.casos button i{display:block;font-style:normal;font-size:1.8rem;margin-bottom:4px}
-.casos button.on{border-color:var(--ouro);background:#fff4e8;transform:scale(1.04)}
-.resp{margin-top:14px;background:var(--azul);color:#fff;border-radius:16px;padding:16px;min-height:150px;font-size:.98rem}
-.resp p{margin-bottom:8px}.resp p:last-child{margin-bottom:0}
-.resp .vazio{text-align:center;opacity:.8;padding-top:42px}
-.resp b{color:var(--ouro)}
+/* seu caso (interativo) */
+.casos{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:14px}
+.casos button{background:#fff;border:1.5px solid var(--borda);border-radius:14px;padding:12px 4px;font:inherit;font-size:.8rem;font-weight:700;color:var(--navy);cursor:pointer;line-height:1.15;min-height:84px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;transition:transform .15s,border-color .15s,background .15s}
+.casos button svg{width:26px;height:26px;color:var(--azul)}
+.casos button.on{border-color:var(--navy);background:var(--navy);color:#fff;transform:scale(1.04)}
+.casos button.on svg{color:var(--ouro)}
+.chama button{animation:chama 1.8s ease-in-out infinite}
+.chama button:nth-child(2){animation-delay:.25s}.chama button:nth-child(3){animation-delay:.5s}.chama button:nth-child(4){animation-delay:.75s}.chama button:nth-child(5){animation-delay:1s}.chama button:nth-child(6){animation-delay:1.25s}
+@keyframes chama{0%,100%{box-shadow:0 0 0 0 rgba(30,95,175,0)}50%{box-shadow:0 0 0 5px rgba(30,95,175,.25)}}
+.resp{margin-top:14px;background:linear-gradient(145deg,var(--navy2),var(--navy));color:#fff;border-radius:18px;padding:18px;min-height:156px}
+.resp .vazio{text-align:center;opacity:.85;padding-top:44px;font-size:.95rem}
+.resp ul{list-style:none;display:grid;gap:10px}
+.resp li{display:flex;gap:10px;font-size:.96rem;line-height:1.4}
+.resp li svg{color:var(--ouro);width:20px;height:20px;margin-top:1px}
+.resp a{display:inline-flex;align-items:center;gap:6px;color:var(--ouro);font-weight:800;margin-top:14px;text-decoration:none}
 .resp.anim{animation:aparece .35s ease}
 @keyframes aparece{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
-.tiles{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.tiles div{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:14px 10px;text-align:center;font-weight:700;color:var(--azul);font-size:.92rem;line-height:1.25}
-.tiles i{display:block;font-style:normal;font-size:2rem;margin-bottom:6px}
-.praquem{text-align:center;font-weight:800;color:var(--azul);margin:20px 0 10px}
-.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
-.chips span{background:#fff;border:1px solid #e3e8ef;border-radius:99px;padding:6px 12px;font-size:.88rem;font-weight:600}
-.tl{display:grid;gap:10px;margin-bottom:18px;text-align:left}
-.tl details{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);border-radius:14px;margin:0;color:#fff}
-.tl summary{display:flex;align-items:center;gap:10px;padding:12px 14px;color:#fff}
-.tl summary i{font-style:normal;font-size:1.5rem}
-.tl summary span{background:var(--ouro);color:#fff;font-size:.7rem;font-weight:800;padding:2px 8px;border-radius:99px}
-.tl summary::after{margin-left:auto;color:var(--ouro)}
-.tl p{padding:0 14px 14px;font-size:.95rem;line-height:1.55}
-.tl .agora{border-color:var(--ouro);background:rgba(242,140,40,.15)}
-.qtd{display:flex;justify-content:center;gap:10px;margin-bottom:14px}
-.qtd button{width:56px;height:44px;border-radius:12px;border:2px solid #e3e8ef;background:#fff;font:inherit;font-weight:800;font-size:1.1rem;color:var(--azul);cursor:pointer}
-.qtd button.on{background:var(--azul);color:#fff;border-color:var(--azul)}
+
+/* 3. benefícios */
+.benef .lista li{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:14px;box-shadow:0 4px 14px rgba(11,47,91,.05)}
+
+/* 4. urgência */
+.urg{background:linear-gradient(180deg,var(--navy),#0E3A70);color:#fff}
+.urg h2{color:#fff}
+.urg .lead{color:#D6E2F3}
+.tl{display:grid;gap:10px;margin:8px 0 22px}
+.tl details{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:14px}
+.tl summary{display:flex;align-items:center;gap:12px;padding:14px;cursor:pointer;list-style:none;font-weight:700}
+.tl summary::-webkit-details-marker{display:none}
+.tl summary .ico{flex-basis:40px;height:40px;background:rgba(254,196,45,.14);color:var(--ouro)}
+.tl summary small{display:block;font-size:.7rem;font-weight:800;letter-spacing:.8px;color:var(--ouro)}
+.tl summary::after{content:"+";margin-left:auto;font-size:1.3rem;color:var(--ouro)}
+.tl details[open] summary::after{content:"−"}
+.tl p{padding:0 16px 16px 66px;font-size:.93rem;color:#DCE6F4;line-height:1.5}
+.tl .agora{border-color:var(--ouro);background:rgba(254,196,45,.1)}
+.pergunta{background:#fff;color:var(--navy);border-radius:18px;padding:22px 18px;text-align:center;margin-bottom:18px}
+.pergunta b{display:block;font-size:1.15rem;line-height:1.3;text-transform:uppercase;font-weight:800}
+.pergunta p{color:var(--cinza);font-size:.94rem;margin-top:8px}
+
+/* 5. identificação */
+.ident{display:grid;gap:10px}
+.ident div{background:#fff;border-left:4px solid var(--azul);border-radius:12px;padding:14px 16px;box-shadow:0 4px 14px rgba(11,47,91,.05)}
+.ident b{display:block;color:var(--navy);font-size:.92rem;text-transform:uppercase;font-weight:800;letter-spacing:.2px;margin-bottom:3px}
+.ident p{font-size:.92rem;color:var(--cinza)}
+
+/* 6. tudo o que vai receber */
+.recebebox{background:#fff;border:1px solid var(--borda);border-radius:20px;padding:20px;box-shadow:0 16px 36px rgba(11,47,91,.1)}
+.recebebox .capa{width:62%;margin:0 auto 18px;border-radius:10px;box-shadow:0 14px 30px rgba(11,47,91,.25)}
+.recebebox .lista li{font-size:.95rem}
+
+/* 7. bônus */
+.bon{display:grid;gap:14px}
+.bon>div{background:#fff;border:1px solid var(--borda);border-radius:18px;padding:14px;display:flex;gap:14px;box-shadow:0 6px 18px rgba(11,47,91,.07);cursor:zoom-in}
+.bon img{flex:0 0 100px;width:100px;height:150px;object-fit:cover;border-radius:10px;box-shadow:0 6px 14px rgba(11,47,91,.2)}
+.bon small{display:block;font-size:.7rem;font-weight:800;letter-spacing:.8px;color:var(--azul)}
+.bon b{display:block;color:var(--navy);font-size:1rem;line-height:1.25;margin:2px 0 4px}
+.bon p{font-size:.86rem;color:var(--cinza);line-height:1.4}
+.bon ul{list-style:none;margin:6px 0 8px;display:grid;gap:3px}
+.bon ul li{font-size:.82rem;display:flex;gap:6px;align-items:center;color:var(--texto)}
+.bon ul svg{width:14px;height:14px;color:var(--verde);stroke-width:3}
+.gratis{display:inline-block;background:#E6F5EC;color:var(--verde2);font-weight:800;font-size:.74rem;padding:3px 10px;border-radius:99px;letter-spacing:.3px}
+
+/* comparativo */
+.verdec{background:linear-gradient(180deg,#F2FBF5,#E3F4E9)}
+.qtd{display:flex;justify-content:center;gap:10px;margin:12px 0 16px}
+.qtd button{width:58px;height:48px;border-radius:12px;border:1.5px solid var(--borda);background:#fff;font:inherit;font-weight:800;font-size:1.1rem;color:var(--navy);cursor:pointer}
+.qtd button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
 .conta{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.lado{border-radius:16px;padding:14px 10px;text-align:center}
-.lado .ic{width:44px;height:44px;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;font-size:1.4rem;font-weight:800;color:#fff}
-.lado p{font-size:.78rem;line-height:1.2;margin-top:6px}
-.lado b{display:block;font-size:1.35rem;line-height:1.1;margin:2px 0 6px}
+.lado{border-radius:18px;padding:16px 10px;text-align:center}
+.lado .mk{width:46px;height:46px;border-radius:50%;margin:0 auto 8px;display:flex;align-items:center;justify-content:center;color:#fff}
+.lado .mk svg{width:24px;height:24px;stroke-width:3}
+.lado p{font-size:.78rem;line-height:1.25;margin-top:6px}
+.lado b{display:block;font-size:1.3rem;line-height:1.1;margin:2px 0 6px}
+.lado b.menor{font-size:1rem;white-space:nowrap}
 .lado small{font-size:.7rem;font-weight:600}
-.ruim{background:#fdecec;border:2px solid #f3b5b5;color:#7a2a2a}
-.ruim .ic{background:#d93636}
-.ruim b{color:#c62828;text-decoration:line-through;text-decoration-thickness:2px}
-.bom{background:#e8f7ee;border:2px solid #22a45a;color:#14532d;box-shadow:0 8px 24px rgba(34,164,90,.22)}
-.bom .ic{background:#22a45a}
-.bom b{color:#15803d}
-.lado b+p+b{font-size:1.02rem;white-space:nowrap}
-.economiza{margin-top:12px;background:#22a45a;color:#fff;text-align:center;font-weight:800;border-radius:12px;padding:12px;font-size:1.02rem}
-.economiza b{font-size:1.3rem}
-.semck li::before{content:none!important}
-.garantia p b{display:block}
-.zoom{position:fixed;inset:0;z-index:99;background:rgba(10,18,34,.94);display:none;align-items:center;justify-content:center;padding:14px}
-.zoom.on{display:flex}
-.zoom img{max-height:100%;max-width:100%;border-radius:10px;touch-action:pinch-zoom}
-.zoom button{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:#fff;font-size:1.3rem;font-weight:800;cursor:pointer}
+.ruim{background:#FDEEEE;border:1.5px solid #F2BDBD;color:#6B1F1F}
+.ruim .mk{background:#B01C1C}
+.ruim b{color:#A61B1B;text-decoration:line-through;text-decoration-thickness:2px}
+.bom{background:#fff;border:2px solid var(--verde);color:#0F3D22;box-shadow:0 10px 26px rgba(23,138,79,.2)}
+.bom .mk{background:var(--verde)}
+.bom b{color:var(--verde2)}
+.economiza{margin-top:12px;background:var(--verde2);color:#fff;text-align:center;font-weight:800;border-radius:14px;padding:14px;font-size:1.02rem}
+.economiza b{font-size:1.3rem;color:var(--ouro)}
+.fonte{font-size:.75rem;color:var(--cinza);text-align:center;margin-top:10px}
 
-/* v6: dobras fixas, bônus em grade, extras com imagem */
-html{scroll-snap-type:y mandatory}
-.hero,section{min-height:100svh;display:flex;flex-direction:column;justify-content:center;scroll-snap-align:start;scroll-snap-stop:always}
-section{padding:24px 0 84px}
-footer{scroll-snap-align:end}
-section:nth-of-type(even):not(.urg){background:#fff}
-.bgrade{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.bgrade div{background:#fff;border:2px dashed var(--ouro);border-radius:14px;padding:6px 6px 8px;text-align:center;cursor:zoom-in}
-.bgrade img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:top;border-radius:10px}
-.bgrade b{display:block;font-size:.82rem;color:var(--azul);margin-top:6px;line-height:1.2}
-.rotulo.laranja{background:var(--ouro)}
-.ext{display:grid;gap:12px}
-.ext>div{display:flex;gap:12px;align-items:center;background:#fff;border:2px solid #f6c99b;border-radius:16px;padding:10px;box-shadow:0 6px 18px rgba(242,140,40,.12)}
-.ext img{flex:0 0 96px;width:96px;border-radius:10px}
-.ext b{display:block;color:var(--azul);font-size:1rem;line-height:1.2}
-.ext p{font-size:.85rem;color:#4a5558;margin:4px 0 6px;line-height:1.3}
-.ext span{display:inline-block;background:var(--ouro);color:#fff;font-weight:800;padding:3px 10px;border-radius:99px;font-size:.9rem}
-.planos{gap:12px}
-.completo{padding:18px 16px}
-.completo .topo{display:flex;gap:12px;align-items:center;margin-top:4px}
-.completo .topo img{width:120px;max-width:120px;margin:0;border-radius:10px}
-.completo .topo h3{margin:0}
-.completo .topo small{font-size:.8rem;color:var(--cinza)}
-.duas{grid-template-columns:1fr 1fr;font-size:.88rem!important;gap:6px 8px!important}
-.basico{display:flex;align-items:center;gap:10px;padding:12px 14px}
-.basico h3{font-size:1rem;margin:0}
-.basico p{font-size:.8rem;margin:0}
-.basico .dir{margin-left:auto;text-align:center}
-.basico .preco{font-size:1.2rem}
-.basico .btn{padding:8px 12px;font-size:.78rem;white-space:nowrap}
-.garsec{background:var(--azul)!important;color:#fff;text-align:center}
-.garsec h2{color:#fff}
-.selo7{width:170px;height:170px;margin:0 auto 18px;border-radius:50%;background:radial-gradient(circle at 30% 30%,#ffb45e,var(--ouro));border:6px solid #fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;box-shadow:0 0 0 10px rgba(242,140,40,.25);animation:pulso 2.4s ease-in-out infinite}
-.selo7 span{font-size:1.8rem}
-.selo7 b{font-size:3.6rem;color:#fff}
-.selo7 small{font-size:.72rem;font-weight:800;color:var(--azul)}
-.gpassos{display:flex;align-items:center;gap:6px;margin-bottom:22px}
-.gpassos div{flex:1;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);border-radius:14px;padding:12px 4px;font-size:.8rem;font-weight:700;line-height:1.2}
-.gpassos i{display:block;font-style:normal;font-size:1.8rem;margin-bottom:6px}
-.gpassos em{font-style:normal;color:var(--ouro);font-weight:800;font-size:1.4rem}
-.ext small{display:block;font-size:.7rem;font-weight:800;color:#c96a12;letter-spacing:.3px}
-.bon>div{border-color:#cfd8e6;box-shadow:0 6px 18px rgba(27,42,74,.10)}
-.ext span.gratis{background:#22a45a}
-.ext>div{cursor:zoom-in}
-.selo30{width:min(250px,62vw);margin:0 auto 10px;filter:drop-shadow(0 10px 24px rgba(0,0,0,.35));animation:pulso 2.4s ease-in-out infinite}
-.selo30.rv.on{opacity:1}
-.garmini{display:flex;align-items:center;gap:10px;margin-top:12px;background:#f3f7ff;border-radius:12px;padding:8px 10px}
-.garmini img{width:54px;flex:0 0 54px}
-.garmini p{font-size:.8rem;line-height:1.3;color:#4a5558}
-.garmini b{display:block;color:var(--azul);font-size:.9rem}
-.faqsec details{margin-bottom:8px}
-.faqsec summary{padding:12px 14px;font-size:.95rem}
-@media (max-height:700px){.garmini{margin-top:8px;padding:4px 8px}.garmini img{width:40px;flex-basis:40px}.garmini p{font-size:0}.garmini b{font-size:.85rem}.completo .topo img{width:90px}.hero{padding:10px 0 12px}.hero img{height:min(calc(100svh - 345px),calc(100vw - 28px))!important;min-height:150px}.hero .confia{display:none}.hero h1{font-size:1.4rem}section{padding:14px 0 72px}h2{margin-bottom:10px}.bgrade img{aspect-ratio:16/10}.ext img{flex-basis:72px;width:72px}.ext p{display:none}.carrossel{max-width:300px;margin:0 auto}.tl p{font-size:.88rem}}
+/* 8. planos */
+.planosec{background:radial-gradient(120% 60% at 50% 0%,#164A8A 0%,var(--navy) 60%)}
+.planosec h2{color:#fff}
+.planosec .lead{color:#D6E2F3}
+.completo{background:#fff;border-radius:22px;padding:26px 20px 20px;position:relative;border:3px solid var(--ouro);box-shadow:0 24px 50px rgba(0,0,0,.35)}
+.completo .tag{position:absolute;top:-15px;left:50%;transform:translateX(-50%);display:inline-flex;align-items:center;gap:6px;background:var(--ouro);color:var(--navy);font-weight:800;font-size:.78rem;letter-spacing:.6px;padding:6px 16px;border-radius:99px;white-space:nowrap}
+.completo .tag svg{width:15px;height:15px;fill:var(--navy);stroke:var(--navy)}
+.completo .mockp{width:88%;margin:0 auto 10px;border-radius:14px}
+.completo h3{text-align:center;color:var(--navy);font-size:1.4rem;font-weight:800;text-transform:uppercase}
+.completo .sub3{text-align:center;color:var(--azul);font-weight:700;font-size:.92rem;margin-bottom:14px}
+.completo .lista li{font-size:.95rem}
+.preco{text-align:center;margin:18px 0 14px}
+.preco .valor{font-size:3rem;font-weight:800;color:var(--navy);line-height:1;letter-spacing:-1px}
+.preco .valor small{font-size:1.2rem;vertical-align:top;margin-right:4px}
+.preco span{display:block;font-size:.85rem;color:var(--cinza);margin-top:4px}
+.garmini{display:flex;align-items:center;gap:12px;margin-top:14px;background:var(--azulc);border-radius:14px;padding:10px 12px}
+.garmini img{width:58px;flex:0 0 58px}
+.garmini p{font-size:.82rem;line-height:1.35;color:var(--cinza)}
+.garmini b{display:block;color:var(--navy);font-size:.95rem}
+.basico{margin-top:18px;background:#D9DEE5;border-radius:12px;padding:14px 16px;color:#4B5563;font-size:.84rem;display:flex;gap:12px;align-items:center}
+.basico b{display:block;font-size:.9rem;color:#374151}
+.basico .dir{margin-left:auto;text-align:right;flex:0 0 auto}
+.basico .dir span{display:block;font-weight:700;color:#374151}
+.basico a{display:inline-block;margin-top:4px;font-size:.76rem;color:#374151;border:1px solid #9CA3AF;border-radius:8px;padding:6px 8px;text-decoration:none}
 
-/* v7: acessibilidade (PageSpeed) */
-.btn{background:#C85A0A;box-shadow:0 4px 0 #8f3f05;font-size:1.15rem}
-.selo{color:#ffc58f;border-color:#ffc58f}
-.pt span,.tl summary span,.rotulo.laranja,.ext span,.completo .tag{background:#B4530A!important;color:#fff!important}
-.ext span.gratis{background:#15803d!important}
-.economiza{background:#15803d}
-.urg .sub{color:#dfe6f1}
-.casos button,.qtd button{min-height:48px}
-.pontos{gap:4px}
-.pontos button{width:24px;height:24px;background:transparent!important;position:relative}
-.pontos button::after{content:"";position:absolute;inset:7px;border-radius:50%;background:#cfd6d8}
-.pontos button.on::after{background:var(--azul)}
-.lado p{color:inherit}
-.ruim{color:#6b1f1f}.ruim b{color:#b01c1c}
-.bom{color:#0f3d22}.bom b{color:#116632}
-.fonte{color:#5b6669}
-.basico{opacity:1;filter:grayscale(.6)}
+/* garantia */
+.garsec{text-align:center}
+.selo30{width:min(230px,60vw);margin:0 auto 16px;filter:drop-shadow(0 14px 26px rgba(11,47,91,.3))}
+.garsec .txt{background:#fff;border:1px solid var(--borda);border-radius:18px;padding:18px;text-align:left;font-size:.95rem;color:var(--texto);margin-bottom:18px}
+.garsec .txt p+p{margin-top:10px}
+.garsec .txt b{color:var(--navy)}
 
-/* v8: cores por tela, planos completos, rodapé, chamadas de toque */
-section:nth-of-type(even):not(.urg){background:transparent}
-.bg-azulclaro{background:linear-gradient(180deg,#eef4fc,#e2ecf9)!important}
-.bg-laranjaclaro{background:linear-gradient(180deg,#fff7ee,#ffecd8)!important}
-.bg-verdeclaro{background:linear-gradient(180deg,#f0faf3,#e1f4e7)!important}
-.bg-branco{background:#fff!important}
-.bg-planos{background:linear-gradient(180deg,#1B2A4A,#24365c)!important}
-.bg-planos h2{color:#fff}
-.urg{background:linear-gradient(180deg,#1B2A4A,#2a3f6b)!important}
-.garsec{background:radial-gradient(circle at 50% 30%,#2e4677,#1B2A4A 70%)!important}
-.plano .topo{display:flex;gap:12px;align-items:center;margin:4px 0 6px}
-.plano .topo img{width:96px;max-width:96px;margin:0;border-radius:10px}
-.plano .topo h3{margin:0}
-.plano .topo small{font-size:.78rem;color:var(--cinza)}
-.itens{list-style:none;display:grid;gap:5px;margin:10px 0 14px;font-size:.9rem}
-.itens li{display:flex;gap:8px;align-items:flex-start;line-height:1.3}
-.itens li::before{content:none!important}
-.itens em{font-style:normal;flex:0 0 20px;height:20px;border-radius:50%;color:#fff;font-size:.7rem;font-weight:800;display:flex;align-items:center;justify-content:center;margin-top:1px}
-.itens .ok{background:#15803d}
-.itens .x{background:#b01c1c}
-.itens .nao{color:#5f686b;text-decoration:line-through}
-.basico{display:block;opacity:1;filter:none;background:#f1f3f5;border:1px solid #d5dbe0}
-.basico .topo img{width:64px;filter:grayscale(.7)}
-.basico .preco{font-size:1.5rem;color:#4a5558}
-.basico .btn{padding:14px;font-size:.95rem;width:100%;white-space:normal}
-.completo .topo img{width:110px;max-width:110px}
-.toque{display:block;width:max-content;margin:0 auto 10px;background:#B4530A;color:#fff;font-weight:800;font-size:.85rem;padding:6px 14px;border-radius:99px;animation:quica 1.2s ease-in-out infinite}
-.toque.inline{display:inline-block;margin:0}
-.urg .toque,.bg-planos .toque{background:#fff;color:var(--azul)}
-@keyframes quica{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
-.chama button{animation:chama 1.6s ease-in-out infinite}
-.chama button:nth-child(2){animation-delay:.2s}.chama button:nth-child(3){animation-delay:.4s}.chama button:nth-child(4){animation-delay:.6s}.chama button:nth-child(5){animation-delay:.8s}.chama button:nth-child(6){animation-delay:1s}
-@keyframes chama{0%,100%{box-shadow:0 0 0 0 rgba(242,140,40,0)}50%{box-shadow:0 0 0 5px rgba(242,140,40,.35)}}
-.dicatoque{margin:-6px 0 12px!important;font-weight:700;color:#7a3a06!important}
-.lupa{animation:quica 1.4s ease-in-out infinite}
-footer{background:#121d35;color:#c9d3e3;padding:34px 0 96px;text-align:left}
-.fmarca{display:flex;gap:12px;align-items:center;margin-bottom:18px}
-.fmarca img{width:54px;border-radius:8px}
-.fmarca b{display:block;color:#fff;font-size:1.05rem}
+/* como é o acesso */
+.passos{display:grid;gap:10px}
+.passo{display:flex;gap:14px;align-items:center;background:#fff;border:1px solid var(--borda);border-radius:16px;padding:14px}
+.passo .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:var(--ouro);font-weight:800;display:flex;align-items:center;justify-content:center}
+.passo b{display:block;color:var(--navy);font-size:.96rem}
+.passo p{font-size:.88rem;color:var(--cinza)}
+
+/* 9. faq */
+details.fq{background:#fff;border:1px solid var(--borda);border-radius:14px;margin-bottom:10px}
+details.fq summary{cursor:pointer;font-weight:700;padding:15px 16px;list-style:none;color:var(--navy);display:flex;gap:10px;align-items:center}
+details.fq summary::-webkit-details-marker{display:none}
+details.fq summary::after{content:"+";margin-left:auto;font-weight:800;font-size:1.2rem;color:var(--azul)}
+details.fq[open] summary::after{content:"−"}
+details.fq p{padding:0 16px 15px;font-size:.94rem;color:var(--cinza)}
+
+/* 10. rodapé */
+footer{background:#071F3D;color:#C9D6E8;padding:40px 0 100px}
+.fmarca{display:flex;gap:12px;align-items:center;margin-bottom:20px}
+.fmarca img{width:56px;border-radius:8px}
+.fmarca b{display:block;color:#fff;font-size:1.02rem}
 .fmarca span{font-size:.85rem}
-.fselos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:18px}
-.fselos div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px;font-size:.85rem;font-weight:700;color:#fff;display:flex;align-items:center;gap:8px}
-.fselos i{font-style:normal;font-size:1.3rem}
-.ftopo{margin-bottom:20px}
-footer nav{justify-content:flex-start;gap:10px;margin:0 0 16px}
-footer nav a{background:rgba(255,255,255,.08);padding:8px 12px;border-radius:99px;text-decoration:none;font-size:.85rem}
-footer .aviso{font-size:.78rem;margin-bottom:6px}
-footer .copy{font-size:.75rem;opacity:.75}
+.fselos{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:20px}
+.fselos div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:11px;font-size:.84rem;font-weight:700;color:#fff;display:flex;align-items:center;gap:8px}
+.fselos svg{color:var(--ouro);width:20px;height:20px}
+footer nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 16px}
+footer nav a{display:inline-flex;align-items:center;gap:6px;color:#fff;background:rgba(255,255,255,.08);padding:9px 13px;border-radius:99px;text-decoration:none;font-size:.85rem}
+footer nav svg{width:16px;height:16px}
+footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
+
+/* barra fixa */
+.barra{position:fixed;left:0;right:0;bottom:0;z-index:50;background:var(--navy);padding:10px 14px calc(10px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px;box-shadow:0 -6px 20px rgba(0,0,0,.25);transform:translateY(110%);transition:transform .35s ease}
+.barra.on{transform:none}
+.barra p{color:#fff;font-size:.78rem;line-height:1.2;flex:1}
+.barra p b{color:var(--ouro);font-size:1.1rem;display:block}
+.barra .btn{width:auto;flex:0 0 auto;padding:12px 16px;font-size:.92rem;box-shadow:0 3px 0 var(--verde2)}
+/* zoom */
+.zoom{position:fixed;inset:0;z-index:99;background:rgba(7,25,50,.95);display:none;align-items:center;justify-content:center;padding:14px}
+.zoom.on{display:flex}
+.zoom img{max-height:100%;max-width:100%;border-radius:10px}
+.zoom button{position:absolute;top:12px;right:12px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;color:var(--navy);cursor:pointer;display:flex;align-items:center;justify-content:center}
+@media (min-width:900px){.wrap{max-width:620px}}
+
+.hero h1.nome{font-size:clamp(1.25rem,5.4vw,1.7rem);color:var(--navy);margin:2px 0 4px}
+.hero .subh{font-size:clamp(1.12rem,4.9vw,1.5rem);font-weight:800;line-height:1.22;color:var(--navy);letter-spacing:-.2px}
+.hero .subh .az{color:var(--azul)}.hero .subh .vd{color:var(--verde)}
+.hero .desc{text-align:center;color:var(--texto);font-size:.97rem;margin:0 auto 18px;max-width:480px}
+.hero .mock{height:min(calc(100svh - 345px),calc(100vw - 30px),520px)}
+@media (max-height:700px){.hero .pill{display:none}.hero h1.nome{font-size:1.05rem}.hero .subh{font-size:1rem}.hero .mock{height:min(calc(100svh - 318px),calc(100vw - 30px));min-height:160px;margin:6px auto}.precohero{margin-bottom:4px}}
 </style>
 </head>
 <body>
 
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+<defs>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+<symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9h18v1.5a3 3 0 0 1-6 0 3 3 0 0 1-6 0 3 3 0 0 1-6 0z"/><path d="M5 13v8h14v-8"/><path d="M10 21v-5h4v5"/></symbol>
+<symbol id="i-receipt" viewBox="0 0 24 24"><path d="M5 2v20l2.5-1.5L10 22l2-1.5 2 1.5 2.5-1.5L19 22V2l-2.5 1.5L14 2l-2 1.5L10 2 7.5 3.5z"/><path d="M9 8h6M9 12h6M9 16h4"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+<symbol id="i-calc" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h.01M12 19h.01M16 19h.01"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="i-map" viewBox="0 0 24 24"><path d="M9 3 3 6v15l6-3 6 3 6-3V3l-6 3-6-3z"/><path d="M9 3v15M15 6v15"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="6" y="2" width="12" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V2H6.5A2.5 2.5 0 0 0 4 4.5z"/><path d="M4 19.5V22h16v-5"/></symbol>
+<symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 22h18M6 18v-7M10 18v-7M14 18v-7M18 18v-7M12 2l9 5H3z"/></symbol>
+<symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+<symbol id="i-card" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+<symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+<symbol id="i-refresh" viewBox="0 0 24 24"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><path d="M21 3v5h-5"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 22a8 8 0 0 1 16 0"/></symbol>
+<symbol id="i-scissors" viewBox="0 0 24 24"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12"/></symbol>
+<symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.8-3.8a6 6 0 0 1-7.9 7.9l-6.9 6.9a2.1 2.1 0 0 1-3-3l6.9-6.9a6 6 0 0 1 7.9-7.9z"/></symbol>
+<symbol id="i-food" viewBox="0 0 24 24"><path d="M3 2v7a3 3 0 0 0 6 0V2M6 2v20M19 15V2a5 5 0 0 0-4 5v6h4v9"/></symbol>
+<symbol id="i-brief" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24"><path d="M22 7 13.5 15.5 8.5 10.5 2 17"/><path d="M16 7h6v6"/></symbol>
+<symbol id="i-alert" viewBox="0 0 24 24"><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0z"/><path d="M12 9v4M12 17h.01"/></symbol>
+<symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 2 10 5-10 5L2 7z"/><path d="m2 17 10 5 10-5M2 12l10 5 10-5"/></symbol>
+<symbol id="i-hand" viewBox="0 0 24 24"><path d="M18 11V6a2 2 0 0 0-4 0M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2c-2.8 0-4.5-.9-6-2.3l-3.6-3.6a2 2 0 0 1 2.8-2.8L7 15"/></symbol>
+<symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C11 3 12 8 12 8s1-5 4.5-5a2.5 2.5 0 0 1 0 5"/></symbol>
+<symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3M11 8v6M8 11h6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></symbol>
+<symbol id="i-bottle" viewBox="0 0 24 24"><path d="M10 2h4M10 2v4l-2 3v13h8V9l-2-3V2"/><path d="M8 13h8"/></symbol>
+<symbol id="i-flag" viewBox="0 0 24 24"><path d="M4 22V4a1 1 0 0 1 1-1h11l-2 4 2 4H5"/></symbol>
+</defs>
+</svg>
+
+<div class="topo-oferta">Oferta especial disponível <b>apenas hoje</b></div>
+
 <!-- 1. VENDA IMEDIATA -->
 <header class="hero">
   <div class="wrap">
-    <span class="selo">Oferta especial válida hoje</span>
-    <h1>O imposto do seu negócio muda em janeiro. <span>Veja em mapas o que fazer agora.</span></h1>
-    <img src="MAPAREFORMA2027-mockup-v1.webp" width="900" height="900" alt="Mapa Visual da Reforma 2027 no celular e páginas impressas" fetchpriority="high">
+    <span class="pill">Mapa Visual da Reforma Tributária 2027</span>
+    <h1 class="nome">Mapa Visual da Reforma Tributária 2027</h1>
+    <p class="subh">Material visual para o dono de negócio entender <span class="az">CBS, IBS, Simples e nota fiscal</span> <span class="vd">de forma simples, visual e organizada</span></p>
+    <img class="mock" src="MAPAREFORMA2027-mockup-v3.webp" width="1024" height="1024" alt="Kit do Mapa Visual da Reforma Tributária 2027: tablet, volumes e bônus" fetchpriority="high">
     <div class="precohero">a partir de <b>R$ 19,90</b><span>pagamento único</span></div>
-    <a class="btn pulsa" href="#planos">QUERO O MAPA VISUAL</a>
-    <div class="confia"><span>Acesso na hora</span><span>Garantia de 30 dias</span></div>
+    <a class="btn pulsa" href="#planos">Acessar agora <svg class="i"><use href="#i-arrow"/></svg></a>
+    <div class="depois">
+      <p class="desc">Entenda a Reforma Tributária <b>sem se perder</b> em <b>leis extensas</b>, <b>lives longas</b> ou <b>áudio de WhatsApp</b>.<br>Material feito para o <b>dono do negócio</b> entender o que muda no <b>preço</b>, na <b>nota</b> e no <b>caixa</b>, separado pelo <b>seu tipo de negócio</b>, de forma <b>simples, visual e organizada</b>.</p>
+      <ul class="lista">
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>3 volumes e mais de 200 páginas organizadas para consulta rápida</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Mapas visuais sobre os principais pontos da Reforma Tributária</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>CBS, IBS, Imposto Seletivo e transição explicados com clareza</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>MEI e Simples Nacional: o que muda e o que continua igual</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Separado por tipo de negócio: loja, salão, oficina, restaurante e serviço</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Cálculos de preço resolvidos com valores de pequeno negócio</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Nota fiscal, split payment e caixa em 2027</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>8 bônus práticos, com planilhas que calculam de verdade</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Material educativo, com atualizações quando sair regra nova</li>
+      </ul>
+      <a class="btn" href="#planos" style="margin-top:20px">Acessar agora <svg class="i"><use href="#i-arrow"/></svg></a>
+      <p class="recebe"><svg class="i"><use href="#i-mail"/></svg>Você recebe tudo na hora, direto no seu e-mail</p>
+    </div>
   </div>
 </header>
 
-
 <main>
-<!-- 2. POR DENTRO + COMO FUNCIONA -->
-<section class="bg-azulclaro">
+<!-- 2. DEMONSTRATIVO -->
+<section class="creme">
   <div class="wrap">
-    <h2>Veja por dentro 👇</h2>
+    <h2>Veja como a Reforma Tributária fica mais fácil quando está organizada visualmente</h2>
+    <p class="lead">O Mapa Visual foi pensado para transformar um assunto técnico em páginas que o dono do negócio entende só de olhar.</p>
     <div class="carrossel" id="carrossel" aria-label="Páginas do material">
       <div class="trilho" id="trilho">
-        <img src="MAPAREFORMA2027-capa-v1.webp" width="800" height="1200" alt="Capa do Mapa Visual da Reforma 2027" loading="lazy">
-        <img src="MAPAREFORMA2027-m01-v1.webp" width="800" height="1200" alt="Mapa 1: a Reforma em 1 página" loading="lazy">
-        <img src="MAPAREFORMA2027-m02-v1.webp" width="800" height="1200" alt="Mapa 2: o que muda em 1º de janeiro de 2027" loading="lazy">
-        <img src="MAPAREFORMA2027-m07-v1.webp" width="800" height="1200" alt="Mapa 7: ficar no DAS ou pagar por fora" loading="lazy">
-        <img src="MAPAREFORMA2027-m12-v1.webp" width="800" height="1200" alt="Mapa 12: preciso reajustar o preço?" loading="lazy">
-        <img src="MAPAREFORMA2027-m19-v1.webp" width="800" height="1200" alt="Mapa 19: o que fazer até 31 de dezembro" loading="lazy">
+        <img src="MAPAREFORMA2027-capa-v3.webp" width="800" height="1200" alt="Capa do Mapa Visual da Reforma Tributária 2027" loading="lazy">
+        <img src="MAPAREFORMA2027-vol1-v1.webp" width="800" height="1200" alt="Volume 1: Entenda a Reforma Tributária 2027" loading="lazy">
+        <img src="MAPAREFORMA2027-vol2-v1.webp" width="800" height="1200" alt="Volume 2: Seu negócio na Reforma" loading="lazy">
+        <img src="MAPAREFORMA2027-vol3-v1.webp" width="800" height="1200" alt="Volume 3: Na prática, preço, nota e caixa" loading="lazy">
+        <img src="MAPAREFORMA2027-pag-exemplo-v1.webp" width="800" height="1200" alt="Página de exemplo: o que muda em 1º de janeiro de 2027" loading="lazy">
       </div>
-      <span class="lupa">🔍 Toque para ampliar</span>
+      <span class="lupa"><svg class="i"><use href="#i-zoom"/></svg>Toque para ampliar</span>
     </div>
     <div class="pontos" id="pontos"></div>
-    <div class="passos">
-      <div><i>🛒</i>Compra</div><em>›</em>
-      <div><i>📩</i>Recebe no e-mail</div><em>›</em>
-      <div><i>🗺️</i>Abre e usa</div>
+
+    <figure class="uso rv">
+      <img src="MAPAREFORMA2027-uso-v2.webp" width="1024" height="1024" alt="Dono de loja consultando o Mapa Visual no tablet, no balcão" loading="lazy">
+      <figcaption>Abre no celular ou no tablet, no balcão, entre um cliente e outro.</figcaption>
+    </figure>
+
+    <p class="h3c">O Mapa Visual da Reforma Tributária possui:</p>
+    <div class="cards">
+      <div class="card rv"><span class="ico"><svg class="i"><use href="#i-map"/></svg></span><div><b>Mapas mentais prontos</b><p>Você não precisa montar resumo do zero. Os principais temas da Reforma já vêm organizados em mapas visuais.</p></div></div>
+      <div class="card rv"><span class="ico"><svg class="i"><use href="#i-target"/></svg></span><div><b>Separado pelo seu tipo de negócio</b><p>MEI, Simples, loja, salão, oficina, restaurante, serviço e quem vende para empresa. Você vai direto no que é seu.</p></div></div>
+      <div class="card rv"><span class="ico"><svg class="i"><use href="#i-flag"/></svg></span><div><b>Cada mapa termina com o que fazer</b><p>Nada de teoria solta. Toda página fecha com a ação prática daquele assunto.</p></div></div>
+      <div class="card rv"><span class="ico"><svg class="i"><use href="#i-book"/></svg></span><div><b>Regras de 2027 com fonte</b><p>Prazos e regras conferidos na lei, com a fonte no rodapé de cada mapa.</p></div></div>
     </div>
   </div>
 </section>
 
-<!-- 3. QUAL É O SEU CASO (interativo) -->
-<section class="casosec bg-laranjaclaro">
+<!-- DEMONSTRATIVO INTERATIVO: SEU CASO -->
+<section class="azulc">
   <div class="wrap">
     <h2>Qual é o seu negócio?</h2>
-    <p class="sub">Toque e veja o que muda para você</p>
-    <div class="toque" id="tq1">👆 Toque no seu</div>
+    <p class="lead" style="margin-bottom:12px">Toque no seu e veja um pedaço do que o mapa mostra para você.</p>
+    <div class="cent"><span class="toque" id="tq1"><svg class="i"><use href="#i-hand"/></svg>Toque no seu</span></div>
     <div class="casos chama" id="casos">
-      <button data-c="mei"><i>🧑‍🔧</i>MEI</button>
-      <button data-c="loja"><i>🏪</i>Loja</button>
-      <button data-c="servico"><i>💇</i>Salão ou serviço</button>
-      <button data-c="rest"><i>🍽️</i>Restaurante</button>
-      <button data-c="oficina"><i>🔧</i>Oficina</button>
-      <button data-c="empresa"><i>🤝</i>Vendo para empresa</button>
+      <button data-c="mei"><svg class="i"><use href="#i-user"/></svg>MEI</button>
+      <button data-c="loja"><svg class="i"><use href="#i-store"/></svg>Loja</button>
+      <button data-c="servico"><svg class="i"><use href="#i-scissors"/></svg>Salão ou serviço</button>
+      <button data-c="rest"><svg class="i"><use href="#i-food"/></svg>Restaurante</button>
+      <button data-c="oficina"><svg class="i"><use href="#i-wrench"/></svg>Oficina</button>
+      <button data-c="empresa"><svg class="i"><use href="#i-brief"/></svg>Vendo para empresa</button>
     </div>
-    <div class="resp" id="resp"><p class="vazio">👆 Escolha um botão acima</p></div>
+    <div class="resp" id="resp"><p class="vazio">Escolha um dos botões acima</p></div>
   </div>
 </section>
 
-<!-- 4. O QUE VOCÊ RESOLVE -->
-<section class="bg-branco">
+<!-- 3. BENEFÍCIOS -->
+<section class="benef">
   <div class="wrap">
-    <h2>Com o mapa você resolve</h2>
-    <div class="tiles">
-      <div class="rv"><i>💰</i>Preço sem chute</div>
-      <div class="rv"><i>🧾</i>Nota sem erro</div>
-      <div class="rv"><i>📅</i>Prazos na mão</div>
-      <div class="rv"><i>🗣️</i>12 perguntas para o contador</div>
-      <div class="rv"><i>🚫</i>Fim do boato de WhatsApp</div>
-      <div class="rv"><i>⏱️</i>Tudo em 1 tarde</div>
-    </div>
-    <p class="praquem">Feito para quem tem</p>
-    <div class="chips"><span>🏪 Loja</span><span>💇 Salão</span><span>🔧 Oficina</span><span>🍽️ Restaurante</span><span>💼 Serviço</span><span>🧑‍🔧 MEI</span></div>
+    <h2>Entenda a Reforma Tributária de uma maneira mais simples e organizada</h2>
+    <p class="lead">O que muda na rotina do seu negócio depois de usar o mapa.</p>
+    <ul class="lista">
+      <li class="rv"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Pare de perder tempo juntando vídeo, notícia e áudio de WhatsApp</li>
+      <li class="rv"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Saiba se precisa mesmo mexer no preço, antes de perder cliente</li>
+      <li class="rv"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Emita a nota de 2027 sem o erro que trava a venda</li>
+      <li class="rv"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Chegue no contador sabendo exatamente o que perguntar</li>
+      <li class="rv"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Decida com calma entre ficar no DAS ou pagar por fora</li>
+      <li class="rv"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Separe o imposto do caixa e não leve susto no fim do mês</li>
+    </ul>
   </div>
 </section>
 
-<!-- 5. LINHA DO TEMPO (toque para abrir) -->
+<!-- 4. URGÊNCIA -->
 <section class="urg">
   <div class="wrap">
-    <h2>O que vem por aí ⏳</h2>
-    <p class="sub"><span class="toque inline">👆 Toque em cada data</span></p>
+    <h2>O que está acontecendo agora e o que vem em 2027</h2>
+    <p class="lead" style="margin-bottom:12px">A Reforma já é lei. Veja o calendário que mexe com o seu negócio.</p>
+    <div class="cent" style="margin-bottom:12px"><span class="toque" style="background:#fff;color:var(--navy)"><svg class="i"><use href="#i-hand"/></svg>Toque em cada data</span></div>
     <div class="tl">
-      <details class="agora" open><summary><i>🔴</i><span>AGORA</span>Prazos de dezembro</summary><p>📌 Até 15/12 o Senado fixa a alíquota da CBS.<br>📌 Até 20/12 quem é do Simples e escolheu pagar por fora pode desistir.</p></details>
-      <details><summary><i>🗓️</i><span>1º JAN</span>Começa a CBS</summary><p>❌ PIS e Cofins acabam.<br>🧾 A nota passa a mostrar IBS e CBS.</p></details>
-      <details><summary><i>🍺</i><span>FEV</span>Imposto Seletivo</summary><p>📈 Bebida, cigarro e outros produtos podem ficar mais caros.</p></details>
-      <details><summary><i>🔀</i><span>MAR</span>Nova escolha no Simples</summary><p>🗳️ Abre a janela para decidir entre DAS ou por fora, valendo a partir de julho.</p></details>
+      <details class="agora" open><summary><span class="ico"><svg class="i"><use href="#i-alert"/></svg></span><span><small>AGORA · DEZEMBRO DE 2026</small>Prazos que não voltam</span></summary><p>Até 20/12, quem está no Simples e escolheu pagar o IBS e a CBS por fora ainda pode desistir. E o sistema de nota precisa estar pronto para janeiro.</p></details>
+      <details><summary><span class="ico"><svg class="i"><use href="#i-cal"/></svg></span><span><small>1º DE JANEIRO DE 2027</small>Começa a cobrança da CBS</span></summary><p>PIS e Cofins acabam. A nota fiscal passa a mostrar IBS e CBS, e o cliente empresa começa a olhar o crédito antes de comprar.</p></details>
+      <details><summary><span class="ico"><svg class="i"><use href="#i-bottle"/></svg></span><span><small>FEVEREIRO DE 2027</small>Imposto Seletivo e preços novos</span></summary><p>Bebida, cigarro e outros produtos podem chegar mais caros. Fornecedores ajustam a tabela.</p></details>
+      <details><summary><span class="ico"><svg class="i"><use href="#i-swap"/></svg></span><span><small>MARÇO DE 2027</small>Nova escolha no Simples</span></summary><p>Abre a janela para decidir entre pagar no DAS ou por fora, valendo a partir de julho.</p></details>
     </div>
-    <a class="btn pulsa" href="#planos">QUERO ME ORGANIZAR AGORA</a>
+    <div class="pergunta">
+      <b>Quanto tempo você ainda vai perder tentando entender a Reforma Tributária em conteúdos soltos?</b>
+      <p>Quem se organiza agora não reajusta preço no susto, não erra a nota em janeiro e não perde o prazo do Simples.</p>
+    </div>
+    <p style="text-align:center;color:#D6E2F3;margin-bottom:12px;font-weight:700">Aproveite a oferta por tempo limitado</p>
+    <a class="btn pulsa" href="#planos">Quero me organizar agora <svg class="i"><use href="#i-arrow"/></svg></a>
   </div>
 </section>
 
-<!-- 6. MATERIAL PRINCIPAL -->
-<section class="bg-azulclaro">
+<!-- 5. IDENTIFICAÇÃO -->
+<section class="creme">
   <div class="wrap">
-    <div class="cent"><span class="rotulo">MATERIAL PRINCIPAL</span></div>
-    <h2>Mapa Visual da Reforma 2027</h2>
-    <div class="tiles">
-      <div class="rv"><i>🗺️</i>20 mapas</div>
-      <div class="rv"><i>📱</i>Lê no celular</div>
-      <div class="rv"><i>🖨️</i>Ou imprime</div>
-      <div class="rv"><i>🎯</i>Separado pelo seu caso</div>
-      <div class="rv"><i>✅</i>Cada mapa diz o que fazer</div>
-      <div class="rv"><i>📚</i>Fonte da lei em cada página</div>
+    <h2>Este material é ideal para você que deseja</h2>
+    <p class="lead">Se você se viu em pelo menos uma destas, o Mapa Visual foi feito para você.</p>
+    <div class="ident">
+      <div class="rv"><b>Tem CNPJ e não sabe se vai pagar mais</b><p>Loja, salão, oficina, restaurante ou serviço: o mapa mostra o seu caso.</p></div>
+      <div class="rv"><b>Está no Simples ou é MEI</b><p>Veja o que muda, o que continua igual e o que pede atenção em 2027.</p></div>
+      <div class="rv"><b>Pergunta ao contador e ouve "ainda está indefinido"</b><p>Leve as 12 perguntas certas e saia da conversa com resposta.</p></div>
+      <div class="rv"><b>Vende para outras empresas</b><p>Entenda o crédito de IBS e CBS antes que o cliente troque de fornecedor.</p></div>
+      <div class="rv"><b>Não tem tempo para live de duas horas</b><p>Cada assunto cabe numa página. Dá para ler no intervalo do almoço.</p></div>
+      <div class="rv"><b>Quer parar de cair em boato</b><p>Tudo com a fonte da lei no rodapé, para você conferir quando quiser.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 6. TUDO O QUE VAI RECEBER -->
+<section>
+  <div class="wrap">
+    <div class="cent" style="margin-bottom:10px"><span class="pill"><svg class="i" style="width:14px;height:14px"><use href="#i-zap"/></svg>Acesso imediato</span></div>
+    <h2>Tudo o que você vai receber</h2>
+    <p class="lead">Tudo foi organizado para ser simples, visual e fácil de consultar. São <b>3 volumes e mais de 200 páginas</b> para ler no celular ou imprimir.</p>
+    <div class="recebebox rv">
+      <img class="capa" src="MAPAREFORMA2027-capa-v3.webp" width="800" height="1200" alt="Capa do Mapa Visual da Reforma Tributária 2027" loading="lazy">
+      <ul class="lista">
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span><b>Volume 1: Entenda a Reforma</b>, com CBS, IBS, Imposto Seletivo, linha do tempo e mapas mentais</span></li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span><b>Volume 2: Seu negócio na Reforma</b>, com MEI, Simples e páginas por tipo de negócio</span></li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span><b>Volume 3: Na prática</b>, com cálculos resolvidos, preço, nota fiscal e plano de ação</span></li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span>O que muda em 1º de janeiro de 2027 e o que continua igual</span></li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span>Ficar no DAS ou pagar por fora: a comparação com números</span></li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span>Crédito de IBS e CBS para quem vende para empresa</span></li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span>As 12 perguntas para levar ao seu contador</span></li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span>Fonte da lei em cada página</span></li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span><span>Atualizações quando sair regra nova (plano completo)</span></li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- 7. BÔNUS -->
-<section class="bonsec bg-laranjaclaro">
+<section class="creme">
   <div class="wrap">
-    <div class="cent"><span class="rotulo">BÔNUS DO PLANO COMPLETO</span></div>
-    <h2>+ 6 bônus 🎁 (1 a 3)</h2>
-    <p class="sub dicatoque">👆 Toque no cartão para ver a capa</p>
-    <div class="ext bon">
-      <div class="rv"><img src="MAPAREFORMA2027-b1capa-v1.webp" width="800" height="1200" alt="Bônus 1: Calculadora de Preço 2027" loading="lazy"><div><small>BÔNUS 1</small><b>🧮 Calculadora de Preço</b><p>Planilha que acha o preço certo e mostra o seu lucro</p><span class="gratis">🎁 Grátis no completo</span></div></div>
-      <div class="rv"><img src="MAPAREFORMA2027-b2capa-v1.webp" width="800" height="1200" alt="Bônus 2: Calendário do Dono 2027" loading="lazy"><div><small>BÔNUS 2</small><b>📅 Calendário do Dono</b><p>20 tarefas com prazo para marcar o que já fez</p><span class="gratis">🎁 Grátis no completo</span></div></div>
-      <div class="rv"><img src="MAPAREFORMA2027-b3capa-v1.webp" width="800" height="1200" alt="Bônus 3: Antes x Depois no seu caixa" loading="lazy"><div><small>BÔNUS 3</small><b>💵 Antes x Depois</b><p>O que muda no seu dinheiro, lado a lado</p><span class="gratis">🎁 Grátis no completo</span></div></div>
+    <p class="h3c" style="margin:0 0 6px;color:var(--azul)">E não para por aí...</p>
+    <h2>Tem mais! 8 bônus exclusivos</h2>
+    <p class="lead" style="margin-bottom:12px">Grátis no plano completo. Toque no cartão para ver a capa.</p>
+    <div class="bon">
+      <div class="rv"><img src="MAPAREFORMA2027-b1capa-v3.webp" width="600" height="900" alt="Bônus 1: Calculadora de Preço 2027" loading="lazy"><div><small>BÔNUS #1</small><b>Calculadora de Preço 2027</b><p>Planilha que mostra o preço certo com o imposto de 2027.</p><ul><li><svg class="i"><use href="#i-check"/></svg>Preço sugerido e lucro na hora</li><li><svg class="i"><use href="#i-check"/></svg>Lista para até 30 produtos</li><li><svg class="i"><use href="#i-check"/></svg>Simulação para cliente empresa</li></ul><span class="gratis">Grátis no completo</span></div></div>
+      <div class="rv"><img src="MAPAREFORMA2027-b2capa-v3.webp" width="600" height="900" alt="Bônus 2: Calendário do Dono 2027" loading="lazy"><div><small>BÔNUS #2</small><b>Calendário do Dono 2027</b><p>O que fazer em cada mês, em PDF e planilha.</p><ul><li><svg class="i"><use href="#i-check"/></svg>Prazos mês a mês</li><li><svg class="i"><use href="#i-check"/></svg>Prioridade de cada tarefa</li><li><svg class="i"><use href="#i-check"/></svg>Marque o que já fez</li></ul><span class="gratis">Grátis no completo</span></div></div>
+      <div class="rv"><img src="MAPAREFORMA2027-b3capa-v3.webp" width="600" height="900" alt="Bônus 3: Antes x Depois no seu caixa" loading="lazy"><div><small>BÔNUS #3</small><b>Antes x Depois no seu caixa</b><p>O que muda no seu dinheiro, lado a lado.</p><ul><li><svg class="i"><use href="#i-check"/></svg>Sistema atual x 2027</li><li><svg class="i"><use href="#i-check"/></svg>O que sai e o que entra</li><li><svg class="i"><use href="#i-check"/></svg>Exemplos com valores</li></ul><span class="gratis">Grátis no completo</span></div></div>
+      <div class="rv"><img src="MAPAREFORMA2027-b4capa-v3.webp" width="600" height="900" alt="Bônus 4: Checklist da Nota 2027" loading="lazy"><div><small>BÔNUS #4</small><b>Checklist da Nota 2027</b><p>A conferência rápida antes de emitir a nota.</p><ul><li><svg class="i"><use href="#i-check"/></svg>Campos novos de IBS e CBS</li><li><svg class="i"><use href="#i-check"/></svg>Erros que travam a venda</li><li><svg class="i"><use href="#i-check"/></svg>Conferência em minutos</li></ul><span class="gratis">Grátis no completo</span></div></div>
+      <div class="rv"><img src="MAPAREFORMA2027-b5capa-v3.webp" width="600" height="900" alt="Bônus 5: Glossário do Dono" loading="lazy"><div><small>BÔNUS #5</small><b>Glossário do Dono</b><p>40 termos da Reforma em português simples.</p><ul><li><svg class="i"><use href="#i-check"/></svg>CBS, IBS, crédito e split</li><li><svg class="i"><use href="#i-check"/></svg>Exemplo prático em cada termo</li><li><svg class="i"><use href="#i-check"/></svg>Consulta rápida</li></ul><span class="gratis">Grátis no completo</span></div></div>
+      <div class="rv"><img src="MAPAREFORMA2027-b6capa-v3.webp" width="600" height="900" alt="Bônus 6: Split Payment e o seu caixa" loading="lazy"><div><small>BÔNUS #6</small><b>Split Payment e o seu caixa</b><p>Como o imposto vai ser separado na hora do pagamento.</p><ul><li><svg class="i"><use href="#i-check"/></svg>Como funciona</li><li><svg class="i"><use href="#i-check"/></svg>Planilha de caixa de 12 meses</li><li><svg class="i"><use href="#i-check"/></svg>Alerta de saldo baixo</li></ul><span class="gratis">Grátis no completo</span></div></div>
+      <div class="rv"><img src="MAPAREFORMA2027-b7capa-v3.webp" width="600" height="900" alt="Bônus 7: Imposto Seletivo para quem vende" loading="lazy"><div><small>BÔNUS #7</small><b>Imposto Seletivo para quem vende</b><p>O que fica mais caro em 2027 e como isso chega no seu preço.</p><ul><li><svg class="i"><use href="#i-check"/></svg>Bebidas e cigarros</li><li><svg class="i"><use href="#i-check"/></svg>Veículos</li><li><svg class="i"><use href="#i-check"/></svg>Impacto na sua tabela</li></ul><span class="gratis">Grátis no completo</span></div></div>
+      <div class="rv"><img src="MAPAREFORMA2027-b8capa-v3.webp" width="600" height="900" alt="Bônus 8: Guia de Emissão de Notas" loading="lazy"><div><small>BÔNUS #8</small><b>Guia de Emissão de Notas</b><p>NF-e, NFC-e e NFS-e com IBS e CBS, passo a passo.</p><ul><li><svg class="i"><use href="#i-check"/></svg>Campo a campo</li><li><svg class="i"><use href="#i-check"/></svg>Como evitar rejeição</li><li><svg class="i"><use href="#i-check"/></svg>Cancelamento e correção</li></ul><span class="gratis">Grátis no completo</span></div></div>
     </div>
   </div>
 </section>
 
-<section class="bonsec bg-laranjaclaro">
+<!-- COMPARATIVO: ALTERNATIVA CARA X PRODUTO -->
+<section class="verdec">
   <div class="wrap">
-    <div class="cent"><span class="rotulo">BÔNUS DO PLANO COMPLETO</span></div>
-    <h2>Mais bônus 🎁 (4 a 6)</h2>
-    <p class="sub dicatoque">👆 Toque no cartão para ver a capa</p>
-    <div class="ext bon">
-      <div class="rv"><img src="MAPAREFORMA2027-b4capa-v1.webp" width="800" height="1200" alt="Bônus 4: Checklist da Nota 2027" loading="lazy"><div><small>BÔNUS 4</small><b>🧾 Checklist da Nota</b><p>O que conferir antes de emitir para não perder venda</p><span class="gratis">🎁 Grátis no completo</span></div></div>
-      <div class="rv"><img src="MAPAREFORMA2027-b5capa-v1.webp" width="800" height="1200" alt="Bônus 5: Glossário do Dono" loading="lazy"><div><small>BÔNUS 5</small><b>📖 Glossário do Dono</b><p>As 20 palavras da Reforma em português simples</p><span class="gratis">🎁 Grátis no completo</span></div></div>
-      <div class="rv"><img src="MAPAREFORMA2027-b6capa-v1.webp" width="800" height="1200" alt="Bônus 6: Split Payment e o seu caixa" loading="lazy"><div><small>BÔNUS 6</small><b>🏦 Split Payment</b><p>Planilha de caixa que separa o imposto do mês</p><span class="gratis">🎁 Grátis no completo</span></div></div>
-    </div>
-  </div>
-</section>
-
-<!-- COMPARATIVO: FAÇA A CONTA -->
-<section class="bg-verdeclaro">
-  <div class="wrap">
-    <h2>Faça a conta 🧮</h2>
-    <p class="sub">Quantas dúvidas você levaria a um especialista?</p>
-    <div class="toque" id="tq2">👆 Toque e veja a conta mudar</div>
+    <h2>Faça a conta</h2>
+    <p class="lead" style="margin-bottom:12px">Quantas dúvidas você levaria a um especialista?</p>
+    <div class="cent"><span class="toque" id="tq2"><svg class="i"><use href="#i-hand"/></svg>Toque e veja a conta mudar</span></div>
     <div class="qtd chama" id="qtd"><button data-n="1" class="on">1</button><button data-n="3">3</button><button data-n="5">5</button></div>
     <div class="conta">
       <div class="lado ruim">
-        <div class="ic">✖</div>
+        <div class="mk"><svg class="i"><use href="#i-x"/></svg></div>
         <p>Consulta com advogado tributarista</p>
         <b id="vAdv">R$ 475</b>
         <p>Contador acompanhando</p>
-        <b>R$ 80 a 300<small>/mês</small></b>
+        <b class="menor">R$ 80 a 300<small>/mês</small></b>
       </div>
       <div class="lado bom">
-        <div class="ic">✔</div>
+        <div class="mk"><svg class="i"><use href="#i-check"/></svg></div>
         <p>Mapa Visual completo</p>
         <b>R$ 27,90</b>
-        <p>Consulta quantas vezes quiser</p>
-        <b>R$ 0<small> a mais</small></b>
+        <p>Consulte quantas vezes quiser</p>
+        <b class="menor">R$ 0 <small>a mais</small></b>
       </div>
     </div>
     <div class="economiza">Você deixa de gastar <b id="vEco">R$ 447</b></div>
-    <p class="fonte">Consulta: valor mínimo da tabela de honorários da OAB-SP. Contador: planos para pequenos negócios divulgados por escritórios on-line.</p>
-      </div>
-</section>
-
-
-<!-- EXTRAS (ORDER BUMPS) -->
-<section class="extsec bg-laranjaclaro">
-  <div class="wrap">
-    <div class="cent"><span class="rotulo laranja">OPCIONAL NO PAGAMENTO</span></div>
-    <h2>Quer ir além? ➕</h2>
-    <p class="sub dicatoque">👆 Toque no cartão para ver a capa</p>
-    <p class="sub">Marque na hora de pagar. R$ 9,90 cada.</p>
-    <div class="ext">
-      <div class="rv"><img src="MAPAREFORMA2027-bp1capa-v1.webp" width="600" height="868" alt="Extra: Quanto muda no seu preço" loading="lazy"><div><b>📊 Quanto muda no seu preço</b><p>4 casos com números e simulador DAS x por fora</p><span>+ R$ 9,90</span></div></div>
-      <div class="rv"><img src="MAPAREFORMA2027-bp2capa-v1.webp" width="600" height="868" alt="Extra: O que vai ficar mais caro em 2027" loading="lazy"><div><b>🍺 O que fica mais caro em 2027</b><p>O Imposto Seletivo para quem vende</p><span>+ R$ 9,90</span></div></div>
-      <div class="rv"><img src="MAPAREFORMA2027-bp3capa-v1.webp" width="600" height="868" alt="Extra: Mapa por setor" loading="lazy"><div><b>🏭 Mapa por setor</b><p>O que muda em 6 tipos de negócio</p><span>+ R$ 9,90</span></div></div>
-    </div>
+    <p class="fonte">Consulta: valor mínimo da tabela de honorários da OAB-SP. Contador: planos para pequenos negócios divulgados por escritórios on-line. O mapa não substitui o contador: ele faz você aproveitar melhor cada conversa.</p>
   </div>
 </section>
 
 <!-- 8. PLANOS -->
-<section id="planos" class="bg-planos">
+<section id="planos" class="planosec">
   <div class="wrap">
-    <h2>Escolha o seu acesso</h2>
-    <div class="planos">
-      <div class="rv plano completo">
-        <span class="tag">⭐ MAIS ESCOLHIDO</span>
-        <div class="topo"><img src="MAPAREFORMA2027-mockup-v1.webp" width="900" height="900" alt="Mapa Visual completo com bônus" loading="lazy"><div><h3>Plano Completo</h3><div class="preco">R$ 27,90</div><small>pagamento único</small></div></div>
-        <ul class="itens"><li><em class="ok">✔</em>🗺️ Mapa Visual da Reforma 2027 (20 mapas)</li><li><em class="ok">✔</em>🧮 Bônus 1: Calculadora de Preço 2027</li><li><em class="ok">✔</em>📅 Bônus 2: Calendário do Dono 2027</li><li><em class="ok">✔</em>💵 Bônus 3: Antes x Depois no seu caixa</li><li><em class="ok">✔</em>🧾 Bônus 4: Checklist da Nota 2027</li><li><em class="ok">✔</em>📖 Bônus 5: Glossário do Dono</li><li><em class="ok">✔</em>🏦 Bônus 6: Split Payment e planilha de caixa</li><li><em class="ok">✔</em>🔄 Atualizações quando sair regra nova</li><li><em class="ok">✔</em>🛡️ 30 dias de garantia</li></ul>
-        <a class="btn pulsa" href="checkoutteste.html?plano=completo">QUERO O PLANO COMPLETO</a>
-        <div class="garmini"><img src="MAPAREFORMA2027-selo30-v1.webp" width="589" height="600" alt="30 dias de garantia" loading="lazy"><p><b>30 dias de garantia</b>Não gostou? Devolvemos 100% do valor.</p></div>
-      </div>
-      <div class="rv plano basico">
-        <div class="topo"><img src="MAPAREFORMA2027-capa-v1.webp" width="800" height="1200" alt="Capa do Mapa Visual" loading="lazy"><div><h3>Plano Básico</h3><div class="preco">R$ 19,90</div><small>pagamento único</small></div></div>
-        <ul class="itens"><li class="tem"><em class="ok">✔</em>🗺️ Mapa Visual da Reforma 2027 (20 mapas)</li><li class="nao"><em class="x">✖</em>🧮 Bônus 1: Calculadora de Preço 2027</li><li class="nao"><em class="x">✖</em>📅 Bônus 2: Calendário do Dono 2027</li><li class="nao"><em class="x">✖</em>💵 Bônus 3: Antes x Depois no seu caixa</li><li class="nao"><em class="x">✖</em>🧾 Bônus 4: Checklist da Nota 2027</li><li class="nao"><em class="x">✖</em>📖 Bônus 5: Glossário do Dono</li><li class="nao"><em class="x">✖</em>🏦 Bônus 6: Split Payment e planilha de caixa</li><li class="nao"><em class="x">✖</em>🔄 Atualizações quando sair regra nova</li><li class="tem"><em class="ok">✔</em>🛡️ 30 dias de garantia</li></ul>
-        <a class="btn" href="checkoutteste.html?plano=basico">QUERO SÓ O BÁSICO</a>
-      </div>
+    <div class="cent" style="margin-bottom:10px"><span class="pill">Oferta especial válida hoje</span></div>
+    <h2>Escolha a opção ideal para você</h2>
+    <p class="lead">Pagamento único. Sem mensalidade.</p>
+    <div class="completo rv">
+      <span class="tag"><svg class="i"><use href="#i-star"/></svg>MAIS ESCOLHIDO</span>
+      <img class="mockp" src="MAPAREFORMA2027-mockup-v3.webp" width="1024" height="1024" alt="Plano completo: Mapa Visual e os 8 bônus" loading="lazy">
+      <h3>Plano Completo</h3>
+      <p class="sub3">3 volumes + 8 bônus + atualizações</p>
+      <ul class="lista">
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Mapa Visual da Reforma Tributária 2027 (3 volumes)</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Calculadora de Preço e Calendário do Dono</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Antes x Depois e Checklist da Nota</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Glossário do Dono e Split Payment</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Imposto Seletivo e Guia de Emissão de Notas</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Atualizações quando sair regra nova</li>
+      </ul>
+      <div class="preco"><div class="valor"><small>R$</small>27,90</div><span>pagamento único, acesso na hora</span></div>
+      <a class="btn pulsa" href="checkoutteste.html?plano=completo">Quero o plano completo <svg class="i"><use href="#i-arrow"/></svg></a>
+      <div class="garmini"><img src="MAPAREFORMA2027-selo30-v3.webp" width="600" height="600" alt="30 dias de garantia" loading="lazy"><p><b>30 dias de garantia</b>Não gostou? Devolvemos 100% do valor.</p></div>
+    </div>
+    <div class="basico rv">
+      <div><b>Plano básico</b>Só os 3 volumes. Sem os 8 bônus, sem planilhas e sem atualizações.</div>
+      <div class="dir"><span>R$ 19,90</span><a href="checkoutteste.html?plano=basico">Quero só o básico</a></div>
     </div>
   </div>
 </section>
 
 <!-- GARANTIA -->
-<section class="garsec">
+<section class="garsec azulc">
   <div class="wrap">
-    <img class="selo30 rv" src="MAPAREFORMA2027-selo30-v1.webp" width="600" height="600" alt="Selo de 30 dias de garantia" loading="lazy">
-    <h2>Risco zero para você</h2>
-    <div class="gpassos">
-      <div class="rv"><i>🛒</i>Você compra</div><em>›</em>
-      <div class="rv"><i>👀</i>Usa por até 30 dias</div><em>›</em>
-      <div class="rv"><i>💸</i>Não gostou? Dinheiro de volta</div>
+    <img class="selo30 rv" src="MAPAREFORMA2027-selo30-v3.webp" width="600" height="600" alt="Selo de 30 dias de garantia" loading="lazy">
+    <h2>Garantia de 30 dias: o risco fica do nosso lado</h2>
+    <div class="txt">
+      <p>Use o material por até <b>30 dias</b>. Se achar que ele não deixou a Reforma mais clara para o seu negócio, ou simplesmente não quiser continuar, peça o reembolso.</p>
+      <p><b>Sem burocracia e sem precisar explicar.</b> Você recebe 100% do valor de volta.</p>
+      <p>Essa garantia existe porque o material foi feito para ser usado no dia a dia do seu negócio, não para ficar parado numa pasta.</p>
     </div>
-    <a class="btn pulsa" href="#planos">QUERO O MAPA SEM RISCO</a>
+    <a class="btn pulsa" href="#planos">Quero o mapa sem risco <svg class="i"><use href="#i-arrow"/></svg></a>
+  </div>
+</section>
+
+<!-- COMO É O ACESSO -->
+<section>
+  <div class="wrap">
+    <h2>Como é o acesso</h2>
+    <p class="lead">Em poucos minutos você está com o mapa aberto.</p>
+    <div class="passos">
+      <div class="passo rv"><span class="n">1</span><div><b>Conclua a compra</b><p>Pix ou cartão. O acesso é liberado logo após o pagamento.</p></div></div>
+      <div class="passo rv"><span class="n">2</span><div><b>Receba no e-mail</b><p>O link de acesso chega no e-mail usado na compra.</p></div></div>
+      <div class="passo rv"><span class="n">3</span><div><b>Baixe os arquivos</b><p>Mapas em PDF e, no plano completo, as planilhas e os bônus.</p></div></div>
+      <div class="passo rv"><span class="n">4</span><div><b>Use no celular ou imprima</b><p>Consulte sempre que o assunto aparecer no seu negócio.</p></div></div>
+    </div>
   </div>
 </section>
 
 <!-- 9. PERGUNTAS FREQUENTES -->
-<section class="faqsec bg-azulclaro">
+<section class="creme">
   <div class="wrap">
-    <h2>Dúvidas? ❓</h2>
-    <p class="sub"><span class="toque inline">👆 Toque na pergunta</span></p>
-    <details><summary>Como recebo o material?</summary><p>Logo após a confirmação do pagamento, você recebe o acesso no e-mail usado na compra.</p></details>
-    <details><summary>Preciso entender de contabilidade?</summary><p>Não. Os mapas foram feitos para o dono do negócio, com exemplos de loja, salão e oficina e sem juridiquês.</p></details>
-    <details><summary>Serve para quem é do Simples Nacional?</summary><p>Sim. Tem mapas só para o Simples, para o MEI, para comércio, para serviço e para quem vende para empresas.</p></details>
-    <details><summary>As informações seguem a lei?</summary><p>Sim. Cada mapa traz a fonte no rodapé: Emenda Constitucional 132/2023, Lei Complementar 214/2025, Lei Complementar 238/2026, MP 1.399/2026 e orientações da Receita Federal.</p></details>
-    <details><summary>E se a regra mudar?</summary><p>No plano completo você recebe as atualizações. A primeira é a alíquota final da CBS, que o Senado fixa até 15 de dezembro de 2026.</p></details>
-    <details><summary>Substitui o meu contador?</summary><p>Não. O material organiza o assunto para você entender o seu caso e conversar com o contador sabendo o que perguntar.</p></details>
-    <details><summary>Tem garantia?</summary><p>Sim, 30 dias. Se não gostar, peça o reembolso nesse prazo e devolvemos 100% do valor.</p></details>
+    <h2>Perguntas frequentes</h2>
+    <p class="lead" style="margin-bottom:12px">Toque na pergunta para ver a resposta.</p>
+    <details class="fq"><summary>Preciso entender de contabilidade?</summary><p>Não. Os mapas foram feitos para o dono do negócio, com exemplos de loja, salão, oficina e prestador de serviço, sem juridiquês.</p></details>
+    <details class="fq"><summary>Como recebo o material?</summary><p>Logo após a confirmação do pagamento, o acesso chega no e-mail usado na compra.</p></details>
+    <details class="fq"><summary>Serve para MEI e Simples Nacional?</summary><p>Sim. Tem mapas só para o MEI, só para o Simples, para comércio, para serviço e para quem vende para empresas.</p></details>
+    <details class="fq"><summary>As informações seguem a lei?</summary><p>Sim. Cada mapa traz a fonte no rodapé: Emenda Constitucional 132/2023, Lei Complementar 214/2025, Lei Complementar 238/2026, MP 1.399/2026 e orientações da Receita Federal.</p></details>
+    <details class="fq"><summary>E se a regra mudar?</summary><p>No plano completo você recebe as atualizações. Por exemplo, quando sair a alíquota final da CBS e do IBS.</p></details>
+    <details class="fq"><summary>Substitui o meu contador?</summary><p>Não. O mapa organiza o assunto para você entender o seu caso e conversar com o contador sabendo o que perguntar.</p></details>
+    <details class="fq"><summary>Funciona no celular?</summary><p>Sim. As páginas são verticais, feitas para ler no celular. Se preferir, dá para imprimir.</p></details>
+    <details class="fq"><summary>Posso pagar no Pix?</summary><p>Sim, no Pix ou no cartão, em pagamento único.</p></details>
+    <details class="fq"><summary>Tem garantia?</summary><p>Sim, 30 dias. Se não gostar, peça o reembolso nesse prazo e devolvemos 100% do valor.</p></details>
   </div>
 </section>
-
 </main>
+
 <!-- 10. RODAPÉ -->
 <footer>
   <div class="wrap">
-    <div class="fmarca"><img src="MAPAREFORMA2027-capa-v1.webp" width="800" height="1200" alt="" loading="lazy"><div><b>Mapa Visual da Reforma 2027</b><span>O que muda no imposto do seu negócio, em mapas simples.</span></div></div>
+    <div class="fmarca"><img src="MAPAREFORMA2027-capa-v3.webp" width="800" height="1200" alt="" loading="lazy"><div><b>Mapa Visual da Reforma Tributária 2027</b><span>O que muda no imposto do seu negócio, em mapas simples.</span></div></div>
     <div class="fselos">
-      <div><i>🔒</i>Compra segura</div>
-      <div><i>⚡</i>Acesso na hora</div>
-      <div><i>🛡️</i>Garantia de 30 dias</div>
-      <div><i>💳</i>Pix ou cartão</div>
+      <div><svg class="i"><use href="#i-lock"/></svg>Compra segura</div>
+      <div><svg class="i"><use href="#i-zap"/></svg>Acesso na hora</div>
+      <div><svg class="i"><use href="#i-shield"/></svg>Garantia de 30 dias</div>
+      <div><svg class="i"><use href="#i-card"/></svg>Pix ou cartão</div>
     </div>
-    <a class="btn ftopo" href="#planos">QUERO O MAPA VISUAL</a>
+    <a class="btn" href="#planos">Quero o Mapa Visual <svg class="i"><use href="#i-arrow"/></svg></a>
     <nav>
-      <a href="suporte.html">💬 Suporte</a>
-      <a href="termos.html">📄 Termos de uso</a>
-      <a href="reembolso.html">↩️ Reembolso</a>
+      <a href="suporte.html"><svg class="i"><use href="#i-chat"/></svg>Suporte</a>
+      <a href="termos.html"><svg class="i"><use href="#i-file"/></svg>Termos de uso</a>
+      <a href="reembolso.html"><svg class="i"><use href="#i-refresh"/></svg>Reembolso</a>
     </nav>
-    <p class="aviso">Material educativo. Não tem ligação com a Receita Federal nem com o Governo Federal.</p>
-    <p class="copy">© 2026 Mapa Visual da Reforma. Todos os direitos reservados.</p>
+    <p class="legal">Material educativo. Não tem ligação com a Receita Federal nem com o Governo Federal. Este site não é afiliado ao Facebook, Instagram ou Google.</p>
+    <p class="legal">© 2026 Mapa Visual da Reforma Tributária. Todos os direitos reservados.</p>
   </div>
 </footer>
 
+<div class="barra" id="barra"><p>Plano completo com 8 bônus<b>R$ 27,90</b></p><a class="btn" href="#planos">Quero agora</a></div>
+<div class="zoom" id="zoom"><button aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button><img alt=""></div>
 
-<div class="barra" id="barra"><p>Plano completo com 6 bônus<b>R$ 27,90</b></p><a class="btn" href="#planos">QUERO AGORA</a></div>
 <script>
 (function(){
   var trilho=document.getElementById('trilho'),car=document.getElementById('carrossel'),pts=document.getElementById('pontos');
@@ -610,49 +599,43 @@ footer .copy{font-size:.75rem;opacity:.75}
   for(var k=0;k<n;k++){var b=document.createElement('button');b.setAttribute('aria-label','Página '+(k+1));(function(k){b.onclick=function(){ir(k)}})(k);pts.appendChild(b)}
   function ir(k){i=(k+n)%n;trilho.style.transform='translateX(-'+(i*100)+'%)';[].forEach.call(pts.children,function(p,j){p.className=j===i?'on':''})}
   function loop(){clearInterval(t);t=setInterval(function(){if(!pausa)ir(i+1)},3500)}
-  var x0=null;
-  car.addEventListener('pointerdown',function(e){pausa=true;x0=e.clientX});
-  car.addEventListener('pointerup',function(e){if(x0!==null){var d=e.clientX-x0;if(Math.abs(d)>40)ir(d<0?i+1:i-1)}x0=null;pausa=false;loop()});
+  var x0=null,y0=null,mov=false;
+  car.addEventListener('pointerdown',function(e){pausa=true;x0=e.clientX;y0=e.clientY;mov=false});
+  car.addEventListener('pointerup',function(e){if(x0!==null){var d=e.clientX-x0;if(Math.abs(d)>40){mov=true;ir(d<0?i+1:i-1)}else if(Math.abs(d)>8||Math.abs(e.clientY-y0)>8){mov=true}}x0=null;pausa=false;loop()});
   car.addEventListener('pointerleave',function(){pausa=false;x0=null});
   car.addEventListener('pointercancel',function(){pausa=false;x0=null});
-  ir(0);loop();
-})();
-
-(function(){
-  var els=document.querySelectorAll('.rv');
-  if(!('IntersectionObserver' in window)){[].forEach.call(els,function(e){e.classList.add('on')});return}
-  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
-  [].forEach.call(els,function(e){io.observe(e)});
-  var barra=document.getElementById('barra'),hero=document.querySelector('.hero'),planos=document.getElementById('planos'),vh=false,vp=false;
-  new IntersectionObserver(function(es){vh=es[0].isIntersecting;up()}).observe(hero);
-  new IntersectionObserver(function(es){vp=es[0].isIntersecting;up()},{threshold:.05}).observe(planos);
-  function up(){barra.classList.toggle('on',!vh&&!vp)}
-})();
-
-
-</script>
-
-<div class="zoom" id="zoom"><button aria-label="Fechar">✕</button><img alt=""></div>
-<script>
-(function(){
-  var car=document.getElementById('carrossel'),z=document.getElementById('zoom'),zi=z.querySelector('img'),x0=0,y0=0;
-  car.addEventListener('pointerdown',function(e){x0=e.clientX;y0=e.clientY});
-  car.addEventListener('click',function(e){if(Math.abs(e.clientX-x0)>8||Math.abs(e.clientY-y0)>8)return;var t=document.getElementById('trilho'),m=(t.style.transform||'').match(/-(\d+)%/),k=m?(+m[1]/100):0,im=t.children[k];zi.src=im.src;zi.alt=im.alt;z.classList.add('on')});
+  var z=document.getElementById('zoom'),zi=z.querySelector('img');
+  function abre(src,alt){zi.src=src;zi.alt=alt||'';z.classList.add('on')}
+  car.addEventListener('click',function(){if(mov)return;var im=trilho.children[i];abre(im.src,im.alt)});
+  document.querySelectorAll('.bon>div').forEach(function(c){c.addEventListener('click',function(){var im=c.querySelector('img');abre(im.src,im.alt)})});
   z.addEventListener('click',function(e){if(e.target!==zi)z.classList.remove('on')});
-  document.querySelectorAll('.ext img').forEach(function(im){im.parentNode.addEventListener('click',function(){zi.src=im.src;zi.alt=im.alt;z.classList.add('on')})});
+  ir(0);loop();
+
+  var els=document.querySelectorAll('.rv');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
+    [].forEach.call(els,function(e){io.observe(e)});
+    var barra=document.getElementById('barra'),hero=document.querySelector('.hero'),planos=document.getElementById('planos'),vh=false,vp=false;
+    new IntersectionObserver(function(es){vh=es[0].isIntersecting;up()}).observe(hero);
+    new IntersectionObserver(function(es){vp=es[0].isIntersecting;up()},{threshold:.05}).observe(planos);
+    function up(){barra.classList.toggle('on',!vh&&!vp)}
+  } else {[].forEach.call(els,function(e){e.classList.add('on')})}
+
+  var ok='<svg class="i"><use href="#i-check"/></svg>';
+  function li(a){return '<ul>'+a.map(function(x){return '<li>'+ok+'<span>'+x+'</span></li>'}).join('')+'</ul>'}
   var R={
-    mei:['<p>✅ Continua no <b>DAS fixo</b> do MEI.</p><p>📈 Limite sobe para <b>R$ 110 mil</b> em 2027.</p><p>🗺️ No mapa: o que conferir na sua nota.</p>'],
-    loja:['<p>✅ Quem fica no Simples continua com <b>a guia do DAS</b>.</p><p>🧾 A nota passa a mostrar <b>IBS e CBS</b>.</p><p>💰 Antes de mexer no preço, faça a conta na calculadora.</p>'],
-    servico:['<p>✅ No Simples, o <b>DAS continua</b>.</p><p>🧾 O ISS segue igual até 2028.</p><p>⚠️ Cliente empresa pode preferir quem gera <b>crédito</b>.</p>'],
-    rest:['<p>✅ No Simples, o <b>DAS continua</b>.</p><p>🍺 Bebida pode ficar mais cara com o <b>Imposto Seletivo</b>.</p><p>💰 Reveja o preço do cardápio na calculadora.</p>'],
-    oficina:['<p>✅ No Simples, o <b>DAS continua</b>.</p><p>🔧 Peça e serviço na mesma nota: veja o que conferir.</p><p>⚠️ Frota de empresa vai olhar o <b>crédito</b>.</p>'],
-    empresa:['<p>⚠️ Seu cliente vai olhar o <b>crédito de IBS e CBS</b>.</p><p>🔀 Pode valer pagar <b>por fora do DAS</b>: a janela abre em março.</p><p>🧮 O mapa compara os dois lados.</p>']
+    mei:li(['Continua no <b>DAS fixo</b> do MEI.','O limite sobe para <b>R$ 110 mil</b> em 2027.','O mapa mostra o que conferir na sua nota.']),
+    loja:li(['Quem fica no Simples continua com <b>a guia do DAS</b>.','A nota passa a mostrar <b>IBS e CBS</b>.','Antes de mexer no preço, faça a conta.']),
+    servico:li(['No Simples, o <b>DAS continua</b>.','O ISS segue igual até 2028.','Cliente empresa pode preferir quem gera <b>crédito</b>.']),
+    rest:li(['No Simples, o <b>DAS continua</b>.','Bebida pode ficar mais cara com o <b>Imposto Seletivo</b>.','Reveja o preço do cardápio com calma.']),
+    oficina:li(['No Simples, o <b>DAS continua</b>.','Peça e serviço na mesma nota: veja o que conferir.','Frota de empresa vai olhar o <b>crédito</b>.']),
+    empresa:li(['Seu cliente vai olhar o <b>crédito de IBS e CBS</b>.','Pode valer pagar <b>por fora do DAS</b>: a janela abre em março.','O mapa compara os dois lados.'])
   };
   var cs=document.getElementById('casos'),rp=document.getElementById('resp');
-  cs.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cs.classList.remove('chama');var t1=document.getElementById('tq1');if(t1)t1.style.visibility='hidden';[].forEach.call(cs.children,function(x){x.classList.toggle('on',x===b)});rp.innerHTML=R[b.dataset.c][0]+'<p style="margin-top:10px"><a href="#planos" style="color:#fff;font-weight:800">👉 Quero o mapa do meu caso</a></p>';rp.classList.remove('anim');void rp.offsetWidth;rp.classList.add('anim')});
+  cs.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cs.classList.remove('chama');document.getElementById('tq1').style.visibility='hidden';[].forEach.call(cs.children,function(x){x.classList.toggle('on',x===b)});rp.innerHTML=R[b.dataset.c]+'<a href="#planos">Quero o mapa do meu caso <svg class="i" style="width:18px;height:18px"><use href="#i-arrow"/></svg></a>';rp.classList.remove('anim');void rp.offsetWidth;rp.classList.add('anim')});
   var q=document.getElementById('qtd');
   function fmt(v){return 'R$ '+v.toLocaleString('pt-BR',{maximumFractionDigits:0})}
-  q.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;q.classList.remove('chama');var t2=document.getElementById('tq2');if(t2)t2.style.visibility='hidden';[].forEach.call(q.children,function(x){x.classList.toggle('on',x===b)});var n=+b.dataset.n;document.getElementById('vAdv').textContent=fmt(475*n);document.getElementById('vEco').textContent=fmt(Math.floor(475*n-27.9))});
+  q.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;q.classList.remove('chama');document.getElementById('tq2').style.visibility='hidden';[].forEach.call(q.children,function(x){x.classList.toggle('on',x===b)});var n=+b.dataset.n;document.getElementById('vAdv').textContent=fmt(475*n);document.getElementById('vEco').textContent=fmt(Math.floor(475*n-27.9))});
 })();
 </script>
 </body>
