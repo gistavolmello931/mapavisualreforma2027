@@ -209,7 +209,7 @@ details.fq[open] summary::after{content:"−"}
 details.fq p{padding:0 16px 15px;font-size:.94rem;color:var(--cinza)}
 
 /* 10. rodapé */
-footer{background:#071F3D;color:#C9D6E8;padding:40px 0 100px}
+footer{background:#071F3D;color:#C9D6E8;padding:40px 0 40px}
 .fmarca{display:flex;gap:12px;align-items:center;margin-bottom:20px}
 .fmarca img{width:56px;border-radius:8px}
 .fmarca b{display:block;color:#fff;font-size:1.02rem}
@@ -241,6 +241,23 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
 .hero .desc{text-align:center;color:var(--texto);font-size:.97rem;margin:0 auto 18px;max-width:480px}
 .hero .mock{height:min(calc(100svh - 345px),calc(100vw - 30px),520px)}
 @media (max-height:700px){.hero .pill{display:none}.hero h1.nome{font-size:1.05rem}.hero .subh{font-size:1rem}.hero .mock{height:min(calc(100svh - 318px),calc(100vw - 30px));min-height:160px;margin:6px auto}.precohero{margin-bottom:4px}}
+
+.faixasec,.pessoasec{background:#fff;padding-bottom:40px;overflow:hidden}
+.pessoasec{background:var(--creme)}
+.faixa{overflow:hidden;margin-top:14px}
+.faixa .trk{display:flex;gap:12px;width:max-content;animation:rola 55s linear infinite}
+.faixa.rev .trk{animation-direction:reverse}
+.faixa img{width:150px;height:225px;object-fit:cover;border-radius:10px;border:1px solid var(--borda);box-shadow:0 6px 16px rgba(11,47,91,.12);flex:0 0 auto}
+.faixa.fotos .trk{animation-duration:45s}
+.faixa.fotos figure{flex:0 0 auto}
+.faixa.fotos img{width:260px;height:260px;border-radius:14px}
+@keyframes rola{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.faixa .trk{animation:none}}
+.eco{text-align:center;background:#E6F5EC;border:1px solid #9BD3B0;border-radius:12px;padding:10px;margin:-4px 0 14px;color:var(--verde2);font-weight:800;font-size:1.02rem}
+.eco b{font-size:1.2rem}
+.eco span{display:block;font-weight:500;font-size:.78rem;color:#3d5a48;margin-top:2px}
+.vid{display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:18px;box-shadow:0 16px 36px rgba(11,47,91,.18);margin:6px 0 4px;background:#e9eef5}
+.eco2{display:block;font-style:normal;font-size:.72rem;color:#1f6b3f;font-weight:700}
 </style>
 </head>
 <body>
@@ -351,6 +368,13 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
   </div>
 </section>
 
+<!-- FAIXA DE PÁGINAS -->
+<section class="faixasec">
+  <div class="wrap"><h2>Mais de 200 páginas como estas</h2><p class="lead">Cada assunto da Reforma numa página visual, do jeito que o dono do negócio entende.</p></div>
+  <div class="faixa" aria-hidden="true"><div class="trk"><img src="MAPAREFORMA2027-mini01-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini02-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini03-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini04-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini05-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini06-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini07-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini01-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini02-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini03-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini04-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini05-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini06-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini07-v1.webp" width="260" height="390" alt="" loading="lazy"></div></div>
+  <div class="faixa rev" aria-hidden="true"><div class="trk"><img src="MAPAREFORMA2027-mini08-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini09-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini10-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini11-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini12-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini13-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini14-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini08-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini09-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini10-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini11-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini12-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini13-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini14-v1.webp" width="260" height="390" alt="" loading="lazy"></div></div>
+</section>
+
 <!-- DEMONSTRATIVO INTERATIVO: SEU CASO -->
 <section class="azulc">
   <div class="wrap">
@@ -383,6 +407,13 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
       <li class="rv"><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Separe o imposto do caixa e não leve susto no fim do mês</li>
     </ul>
   </div>
+</section>
+
+<!-- PESSOAS USANDO -->
+<section class="pessoasec">
+  <div class="wrap"><h2>Donos de negócio usando o Mapa Visual no dia a dia</h2><p class="lead">No balcão, no salão, na oficina ou no escritório: consulta rápida, sem live e sem juridiquês.</p></div>
+  <div class="wrap"><video class="vid" data-src="MAPAREFORMA2027-video-v1.mp4" poster="MAPAREFORMA2027-video-poster-v1.jpg" width="720" height="720" autoplay muted loop playsinline preload="none" aria-label="Donos de negócio usando o Mapa Visual"></video></div>
+  <div class="faixa fotos" aria-hidden="true"><div class="trk"><figure><img src="MAPAREFORMA2027-estudo1-v1.webp" width="640" height="640" alt="" loading="lazy"></figure><figure><img src="MAPAREFORMA2027-estudo2-v1.webp" width="640" height="640" alt="" loading="lazy"></figure><figure><img src="MAPAREFORMA2027-estudo3-v1.webp" width="640" height="640" alt="" loading="lazy"></figure><figure><img src="MAPAREFORMA2027-estudo4-v1.webp" width="640" height="640" alt="" loading="lazy"></figure><figure><img src="MAPAREFORMA2027-estudo1-v1.webp" width="640" height="640" alt="" loading="lazy"></figure><figure><img src="MAPAREFORMA2027-estudo2-v1.webp" width="640" height="640" alt="" loading="lazy"></figure><figure><img src="MAPAREFORMA2027-estudo3-v1.webp" width="640" height="640" alt="" loading="lazy"></figure><figure><img src="MAPAREFORMA2027-estudo4-v1.webp" width="640" height="640" alt="" loading="lazy"></figure></div></div>
 </section>
 
 <!-- 4. URGÊNCIA -->
@@ -512,12 +543,13 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
 <li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Atualizações quando sair regra nova</li>
       </ul>
       <div class="preco"><div class="valor"><small>R$</small>27,90</div><span>pagamento único, acesso na hora</span></div>
+      <div class="eco">Você economiza <b>R$ 447</b><span>Uma única consulta com advogado tributarista custa a partir de R$ 475.</span></div>
       <a class="btn pulsa" href="checkoutteste.html?plano=completo">Quero o plano completo <svg class="i"><use href="#i-arrow"/></svg></a>
       <div class="garmini"><img src="MAPAREFORMA2027-selo30-v3.webp" width="600" height="600" alt="30 dias de garantia" loading="lazy"><p><b>30 dias de garantia</b>Não gostou? Devolvemos 100% do valor.</p></div>
     </div>
     <div class="basico rv">
       <div><b>Plano básico</b>Só os 3 volumes. Sem os 8 bônus, sem planilhas e sem atualizações.</div>
-      <div class="dir"><span>R$ 19,90</span><a href="checkoutteste.html?plano=basico">Quero só o básico</a></div>
+      <div class="dir"><span>R$ 19,90</span><em class="eco2">economiza R$ 455</em><a href="checkoutteste.html?plano=basico">Quero só o básico</a></div>
     </div>
   </div>
 </section>
@@ -582,14 +614,12 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
     <nav>
       <a href="suporte.html"><svg class="i"><use href="#i-chat"/></svg>Suporte</a>
       <a href="termos.html"><svg class="i"><use href="#i-file"/></svg>Termos de uso</a>
-      <a href="reembolso.html"><svg class="i"><use href="#i-refresh"/></svg>Reembolso</a>
     </nav>
     <p class="legal">Material educativo. Não tem ligação com a Receita Federal nem com o Governo Federal. Este site não é afiliado ao Facebook, Instagram ou Google.</p>
     <p class="legal">© 2026 Mapa Visual da Reforma Tributária. Todos os direitos reservados.</p>
   </div>
 </footer>
 
-<div class="barra" id="barra"><p>Plano completo com 8 bônus<b>R$ 27,90</b></p><a class="btn" href="#planos">Quero agora</a></div>
 <div class="zoom" id="zoom"><button aria-label="Fechar"><svg class="i"><use href="#i-x"/></svg></button><img alt=""></div>
 
 <script>
@@ -615,12 +645,10 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
   if('IntersectionObserver' in window){
     var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');io.unobserve(e.target)}})},{threshold:.12});
     [].forEach.call(els,function(e){io.observe(e)});
-    var barra=document.getElementById('barra'),hero=document.querySelector('.hero'),planos=document.getElementById('planos'),vh=false,vp=false;
-    new IntersectionObserver(function(es){vh=es[0].isIntersecting;up()}).observe(hero);
-    new IntersectionObserver(function(es){vp=es[0].isIntersecting;up()},{threshold:.05}).observe(planos);
-    function up(){barra.classList.toggle('on',!vh&&!vp)}
   } else {[].forEach.call(els,function(e){e.classList.add('on')})}
 
+  var vd=document.querySelector('.vid');
+  if(vd&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){vd.src=vd.dataset.src;vd.play&&vd.play().catch(function(){});o.disconnect()}},{rootMargin:'200px'}).observe(vd)}
   var ok='<svg class="i"><use href="#i-check"/></svg>';
   function li(a){return '<ul>'+a.map(function(x){return '<li>'+ok+'<span>'+x+'</span></li>'}).join('')+'</ul>'}
   var R={
