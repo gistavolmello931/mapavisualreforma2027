@@ -258,6 +258,30 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
 .eco span{display:block;font-weight:500;font-size:.78rem;color:#3d5a48;margin-top:2px}
 .vid{display:block;width:100%;height:auto;aspect-ratio:1/1;border-radius:18px;box-shadow:0 16px 36px rgba(11,47,91,.18);margin:6px 0 4px;background:#e9eef5}
 .eco2{display:block;font-style:normal;font-size:.72rem;color:#1f6b3f;font-weight:700}
+.alerta{display:flex;gap:10px;align-items:flex-start;background:#FFF4D6;border:1px solid #F1D28A;border-left:5px solid var(--ouro);border-radius:12px;padding:12px 14px;margin:6px 0 16px;text-align:left;font-size:15px;line-height:1.45;color:var(--texto)}
+.alerta .i{flex:0 0 22px;width:22px;height:22px;color:var(--ouro2);margin-top:1px}
+.comp{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.comp .col{border-radius:16px;padding:16px 14px}
+.comp .sem{background:#F6F7F9;border:1px solid var(--borda)}
+.comp .com{background:#fff;border:2px solid var(--verde);box-shadow:0 8px 22px rgba(23,138,79,.12)}
+.comp h3{font-size:16px;margin:0 0 10px;display:flex;align-items:center;gap:6px}
+.comp .sem h3{color:var(--cinza)}.comp .com h3{color:var(--verde2)}
+.comp ul{list-style:none;padding:0;margin:0}
+.comp li{font-size:14px;line-height:1.4;padding:7px 0;border-top:1px dashed var(--borda)}
+.comp li:first-child{border-top:0}
+.comp .sem li{color:var(--cinza)}
+.passos{display:grid;gap:12px;margin-top:26px;counter-reset:p}
+.passo{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid var(--borda);border-radius:16px;padding:16px}
+.passo .n{flex:0 0 40px;height:40px;border-radius:50%;background:var(--navy);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:18px}
+.passo b{display:block;color:var(--navy);margin-bottom:2px}.passo p{margin:0;font-size:14px;color:var(--cinza)}
+.confia{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:18px}
+.confia .it{background:#fff;border:1px solid var(--borda);border-radius:14px;padding:14px;text-align:center}
+.confia .it b{display:block;font-size:24px;color:var(--navy);line-height:1.1}
+.confia .it span{font-size:13px;color:var(--cinza)}
+.leis{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
+.leis span{background:var(--azulc);color:var(--navy);border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600}
+.vid2{display:block;max-width:420px;margin:18px auto 4px}
+@media(min-width:760px){.confia{grid-template-columns:repeat(4,1fr)}.passos{grid-template-columns:repeat(3,1fr)}}
 </style>
 </head>
 <body>
@@ -305,7 +329,7 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
 </defs>
 </svg>
 
-<div class="topo-oferta">Oferta especial disponível <b>apenas hoje</b></div>
+<div class="topo-oferta">Oferta de <b>lançamento</b>: preço especial para os primeiros compradores</div>
 
 <!-- 1. VENDA IMEDIATA -->
 <header class="hero">
@@ -318,12 +342,13 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
     <a class="btn pulsa" href="#planos">Acessar agora <svg class="i"><use href="#i-arrow"/></svg></a>
     <div class="depois">
       <p class="desc">Entenda a Reforma Tributária <b>sem se perder</b> em <b>leis extensas</b>, <b>lives longas</b> ou <b>áudio de WhatsApp</b>.<br>Material feito para o <b>dono do negócio</b> entender o que muda no <b>preço</b>, na <b>nota</b> e no <b>caixa</b>, separado pelo <b>seu tipo de negócio</b>, de forma <b>simples, visual e organizada</b>.</p>
-      <ul class="lista">
+      <p class="alerta"><svg class="i"><use href="#i-alert"/></svg><span>Está no <b>Simples Nacional</b>? Você tem uma <b>decisão para tomar até março de 2027</b>: ficar com tudo no DAS ou pagar IBS e CBS por fora. O mapa mostra qual caminho combina com o seu negócio.</span></p>
+<ul class="lista">
 <li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>3 volumes e mais de 200 páginas organizadas para consulta rápida</li>
 <li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Mapas visuais sobre os principais pontos da Reforma Tributária</li>
 <li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>CBS, IBS, Imposto Seletivo e transição explicados com clareza</li>
-<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>MEI e Simples Nacional: o que muda e o que continua igual</li>
-<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Separado por tipo de negócio: loja, salão, oficina, restaurante e serviço</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Simples Nacional: os dois caminhos e os prazos para escolher</li>
+<li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Separado por tipo de negócio: loja, salão, oficina, restaurante, serviço e MEI</li>
 <li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Cálculos de preço resolvidos com valores de pequeno negócio</li>
 <li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>Nota fiscal, split payment e caixa em 2027</li>
 <li><span class="ck"><svg class="i"><use href="#i-check"/></svg></span>8 bônus práticos, com planilhas que calculam de verdade</li>
@@ -347,7 +372,7 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
         <img src="MAPAREFORMA2027-vol1-v1.webp" width="800" height="1200" alt="Volume 1: Entenda a Reforma Tributária 2027" loading="lazy">
         <img src="MAPAREFORMA2027-vol2-v1.webp" width="800" height="1200" alt="Volume 2: Seu negócio na Reforma" loading="lazy">
         <img src="MAPAREFORMA2027-vol3-v1.webp" width="800" height="1200" alt="Volume 3: Na prática, preço, nota e caixa" loading="lazy">
-        <img src="MAPAREFORMA2027-pag-exemplo-v1.webp" width="800" height="1200" alt="Página de exemplo: o que muda em 1º de janeiro de 2027" loading="lazy">
+        <img src="MAPAREFORMA2027-pagc1-v1.webp" width="800" height="1200" alt="Página: a Reforma inteira em 1 página" loading="lazy"><img src="MAPAREFORMA2027-pagc2-v1.webp" width="800" height="1200" alt="Página: descubra o seu caso" loading="lazy"><img src="MAPAREFORMA2027-pagc3-v1.webp" width="800" height="1200" alt="Página: qual caminho do Simples é o seu" loading="lazy"><img src="MAPAREFORMA2027-pagc4-v1.webp" width="800" height="1200" alt="Página: o que muda em 1º de janeiro de 2027" loading="lazy">
       </div>
       <span class="lupa"><svg class="i"><use href="#i-zoom"/></svg>Toque para ampliar</span>
     </div>
@@ -370,9 +395,9 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
 
 <!-- FAIXA DE PÁGINAS -->
 <section class="faixasec">
-  <div class="wrap"><h2>Mais de 200 páginas como estas</h2><p class="lead">Cada assunto da Reforma numa página visual, do jeito que o dono do negócio entende.</p></div>
-  <div class="faixa" aria-hidden="true"><div class="trk"><img src="MAPAREFORMA2027-mini01-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini02-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini03-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini04-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini05-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini06-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini07-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini01-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini02-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini03-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini04-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini05-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini06-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini07-v1.webp" width="260" height="390" alt="" loading="lazy"></div></div>
-  <div class="faixa rev" aria-hidden="true"><div class="trk"><img src="MAPAREFORMA2027-mini08-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini09-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini10-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini11-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini12-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini13-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini14-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini08-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini09-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini10-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini11-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini12-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini13-v1.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini14-v1.webp" width="260" height="390" alt="" loading="lazy"></div></div>
+  <div class="wrap"><h2>Mais de 200 páginas como estas</h2><p class="lead">Cada assunto da Reforma numa página visual, do jeito que o dono do negócio entende.</p><video class="vid vid2" data-src="MAPAREFORMA2027-video-v2.mp4" poster="MAPAREFORMA2027-video-poster-v2.jpg" width="720" height="720" autoplay muted loop playsinline preload="none" aria-label="Páginas do Mapa Visual por dentro"></video></div>
+  <div class="faixa" aria-hidden="true"><div class="trk"><img src="MAPAREFORMA2027-mini01-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini02-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini03-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini04-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini05-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini06-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini07-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini01-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini02-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini03-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini04-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini05-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini06-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini07-v2.webp" width="260" height="390" alt="" loading="lazy"></div></div>
+  <div class="faixa rev" aria-hidden="true"><div class="trk"><img src="MAPAREFORMA2027-mini08-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini09-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini10-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini11-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini12-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini13-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini14-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini08-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini09-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini10-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini11-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini12-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini13-v2.webp" width="260" height="390" alt="" loading="lazy"><img src="MAPAREFORMA2027-mini14-v2.webp" width="260" height="390" alt="" loading="lazy"></div></div>
 </section>
 
 <!-- DEMONSTRATIVO INTERATIVO: SEU CASO -->
@@ -409,6 +434,36 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
   </div>
 </section>
 
+
+<!-- COMPARATIVO: COMO VOCÊ APRENDE -->
+<section class="creme">
+  <div class="wrap">
+    <h2>Sem o Mapa x com o Mapa</h2>
+    <p class="lead">O assunto é o mesmo. O que muda é quanto tempo e dinheiro você gasta para entender.</p>
+    <div class="comp">
+      <div class="col sem rv"><h3><svg class="i"><use href="#i-x"/></svg>Sem o Mapa</h3><ul>
+        <li>Horas de vídeo e live sem chegar no seu caso</li>
+        <li>Notícia alarmista dizendo que tudo vai subir</li>
+        <li>Texto de lei cheio de artigo e inciso</li>
+        <li>Pergunta solta para o contador, sem saber o que perguntar</li>
+        <li>Preço mexido no susto, sem fazer conta</li></ul></div>
+      <div class="col com rv"><h3><svg class="i"><use href="#i-check"/></svg>Com o Mapa</h3><ul>
+        <li>Uma página por assunto, entendida só de olhar</li>
+        <li>O que muda e o que continua igual, com a fonte da lei</li>
+        <li>O caminho do seu tipo de negócio</li>
+        <li>12 perguntas prontas para levar ao contador</li>
+        <li>Conta de preço resolvida e planilha que calcula</li></ul></div>
+    </div>
+    <h2 style="margin-top:44px">Como você vai aprender</h2>
+    <p class="lead">Três passos, no seu ritmo, pelo celular ou impresso.</p>
+    <div class="passos">
+      <div class="passo rv"><span class="n">1</span><div><b>Entenda</b><p>Volume 1: CBS, IBS, Imposto Seletivo e o calendário até 2033, uma página por assunto.</p></div></div>
+      <div class="passo rv"><span class="n">2</span><div><b>Ache o seu caso</b><p>Volume 2: MEI, Simples ou Presumido, e a página do seu tipo de negócio.</p></div></div>
+      <div class="passo rv"><span class="n">3</span><div><b>Faça</b><p>Volume 3: contas resolvidas, preço, nota fiscal, plano de ação e perguntas ao contador.</p></div></div>
+    </div>
+    <div class="cent" style="margin-top:22px"><a class="btn" href="#planos">Quero o meu Mapa Visual <svg class="i"><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
 <!-- PESSOAS USANDO -->
 <section class="pessoasec">
   <div class="wrap"><h2>Donos de negócio usando o Mapa Visual no dia a dia</h2><p class="lead">No balcão, no salão, na oficina ou no escritório: consulta rápida, sem live e sem juridiquês.</p></div>
@@ -432,7 +487,7 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
       <b>Quanto tempo você ainda vai perder tentando entender a Reforma Tributária em conteúdos soltos?</b>
       <p>Quem se organiza agora não reajusta preço no susto, não erra a nota em janeiro e não perde o prazo do Simples.</p>
     </div>
-    <p style="text-align:center;color:#D6E2F3;margin-bottom:12px;font-weight:700">Aproveite a oferta por tempo limitado</p>
+    <p style="text-align:center;color:#D6E2F3;margin-bottom:12px;font-weight:700">Organize-se antes de 1º de janeiro</p>
     <a class="btn pulsa" href="#planos">Quero me organizar agora <svg class="i"><use href="#i-arrow"/></svg></a>
   </div>
 </section>
@@ -495,6 +550,23 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
   </div>
 </section>
 
+
+<!-- PROVA: POR QUE CONFIAR -->
+<section>
+  <div class="wrap">
+    <h2>Por que confiar no Mapa Visual</h2>
+    <p class="lead">Sem promessa milagrosa: conteúdo conferido na lei e feito para quem toca um pequeno negócio.</p>
+    <div class="confia">
+      <div class="it rv"><b>+200</b><span>páginas visuais nos 3 volumes</span></div>
+      <div class="it rv"><b>8</b><span>bônus práticos com planilhas</span></div>
+      <div class="it rv"><b>100%</b><span>das páginas com a fonte da lei no rodapé</span></div>
+      <div class="it rv"><b>30 dias</b><span>de garantia incondicional</span></div>
+    </div>
+    <p class="h3c" style="margin-top:22px">Conteúdo baseado em:</p>
+    <div class="leis"><span>Emenda Constitucional 132/2023</span><span>Lei Complementar 214/2025</span><span>Lei Complementar 227/2026</span><span>Decreto 12.955/2026</span></div>
+    <!-- DEPOIMENTOS: preencher com prints reais dos primeiros compradores (nunca inventar) -->
+  </div>
+</section>
 <!-- COMPARATIVO: ALTERNATIVA CARA X PRODUTO -->
 <section class="verdec">
   <div class="wrap">
@@ -526,11 +598,11 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
 <!-- 8. PLANOS -->
 <section id="planos" class="planosec">
   <div class="wrap">
-    <div class="cent" style="margin-bottom:10px"><span class="pill">Oferta especial válida hoje</span></div>
+    <div class="cent" style="margin-bottom:10px"><span class="pill">Preço de lançamento</span></div>
     <h2>Escolha a opção ideal para você</h2>
     <p class="lead">Pagamento único. Sem mensalidade.</p>
     <div class="completo rv">
-      <span class="tag"><svg class="i"><use href="#i-star"/></svg>MAIS ESCOLHIDO</span>
+      <span class="tag"><svg class="i"><use href="#i-star"/></svg>MELHOR CUSTO-BENEFÍCIO</span>
       <img class="mockp" src="MAPAREFORMA2027-mockup-v3.webp" width="1024" height="1024" alt="Plano completo: Mapa Visual e os 8 bônus" loading="lazy">
       <h3>Plano Completo</h3>
       <p class="sub3">3 volumes + 8 bônus + atualizações</p>
@@ -647,8 +719,8 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
     [].forEach.call(els,function(e){io.observe(e)});
   } else {[].forEach.call(els,function(e){e.classList.add('on')})}
 
-  var vd=document.querySelector('.vid');
-  if(vd&&'IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){vd.src=vd.dataset.src;vd.play&&vd.play().catch(function(){});o.disconnect()}},{rootMargin:'200px'}).observe(vd)}
+  [].forEach.call(document.querySelectorAll('.vid'),function(vd){
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es,o){if(es[0].isIntersecting){vd.src=vd.dataset.src;vd.play&&vd.play().catch(function(){});o.disconnect()}},{rootMargin:'200px'}).observe(vd)}});
   var ok='<svg class="i"><use href="#i-check"/></svg>';
   function li(a){return '<ul>'+a.map(function(x){return '<li>'+ok+'<span>'+x+'</span></li>'}).join('')+'</ul>'}
   var R={
