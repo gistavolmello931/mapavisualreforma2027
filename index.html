@@ -286,8 +286,17 @@ footer .legal{font-size:.76rem;line-height:1.5;margin-bottom:8px;color:#AFC0D8}
 .vid2{display:block;max-width:420px;margin:18px auto 4px}
 @media(min-width:760px){.confia{grid-template-columns:repeat(4,1fr)}.passos{grid-template-columns:repeat(3,1fr)}}
 </style>
+<!-- Meta Pixel (carregamento adiado) -->
+<script>
+!function(f,b,e,v){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+var ok=0;function go(){if(ok)return;ok=1;var t=b.createElement(e);t.async=!0;t.src=v;b.head.appendChild(t)}
+['scroll','touchstart','pointerdown','keydown'].forEach(function(ev){f.addEventListener(ev,go,{once:!0,passive:!0})});
+f.addEventListener('load',function(){setTimeout(go,1500)})}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','4223212071304863');fbq('track','PageView');
+</script>
 </head>
 <body>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=4223212071304863&amp;ev=PageView&amp;noscript=1"></noscript>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
 <defs>
